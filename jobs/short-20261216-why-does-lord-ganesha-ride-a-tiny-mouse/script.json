@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why does the mighty, elephant-headed Lord Ganesha ride a tiny, humble mouse?",
+   "mood": "suspense",
+   "screen": "Low-angle close-up of [Lord Ganesha, the radiant elephant-headed deity with four arms, bright yellow silk robes, and a glowing golden crown] seated majestically while a small glowing mouse sits peacefully near his lotus feet, warm temple lighting."
+  },
+  {
+   "text": "According to the Ganesha Purana, this creature was once a proud celestial musician named Kroncha.",
+   "mood": "calm",
+   "screen": "A handsome celestial musician in shimmering silks singing arrogantly in Indra's celestial court, surrounded by floating clouds, divine pillars, and glowing heavenly chandeliers, wide eye-level shot."
+  },
+  {
+   "text": "After accidentally insulting a powerful sage, Kroncha is cursed to become a giant, ravenous rat.",
+   "mood": "action",
+   "screen": "An enraged ascetic sage with long matted hair pointing an accusing finger as swirling dark smoke transforms the musician into [Kroncha, a gargantuan dark-furred rat with red glowing eyes and razor-sharp claws], dramatic rim lighting."
+  },
+  {
+   "text": "The monstrous rodent rampages across the earth, devouring farms and terrifying peaceful hermits.",
+   "mood": "action",
+   "screen": "[Kroncha, a gargantuan dark-furred rat with red glowing eyes and razor-sharp claws] trampling through thatched forest huts and grain fields at dusk, panic-stricken villagers fleeing in the background, Dutch-angle shot."
+  },
+  {
+   "text": "Desperate sages pray to Lord Ganesha, the elephant-headed god of wisdom, for protection.",
+   "mood": "divine",
+   "screen": "Devout sages in saffron garments kneeling in a forest clearing around a sacred fire, raising hands toward heaven in tearful prayer, soft moonlight filtering through banyan trees, medium shot."
+  },
+  {
+   "text": "Smiling calmly, Ganesha casts his blazing golden lasso across the heavens.",
+   "mood": "action",
+   "screen": "[Lord Ganesha, the radiant elephant-headed deity with four arms, bright yellow silk robes, and a glowing golden crown] standing on a cloud, throwing a radiant golden noose that streaks across the twilight sky."
+  },
+  {
+   "text": "The divine rope traps the wild beast and pulls him straight to Ganesha's feet.",
+   "mood": "reveal",
+   "screen": "The golden energy cord tightly wrapped around [Kroncha, a gargantuan dark-furred rat with red glowing eyes and razor-sharp claws], dragging the roaring monster across glowing heavenly mist toward Ganesha, dynamic action angle."
+  },
+  {
+   "text": "Shivering in fear, the monster surrenders his arrogance and begs for mercy.",
+   "mood": "sad",
+   "screen": "The giant rat bowed completely flat upon the misty ground, eyes wide with humility and remorse, trembling beneath the towering presence of Lord Ganesha, ground-level close-up shot."
+  },
+  {
+   "text": "Ganesha shrinks the creature down and chooses him as his eternal sacred vehicle.",
+   "mood": "divine",
+   "screen": "[Lord Ganesha, the radiant elephant-headed deity with four arms, bright yellow silk robes, and a glowing golden crown] placing a gentle blessing palm on [Kroncha, a tiny docile brown mouse with bright curious eyes], golden aura sparkling."
+  },
+  {
+   "text": "This tiny mouse represents our wandering mind, tamed only by supreme divine focus.",
+   "mood": "calm",
+   "screen": "Close-up of [Kroncha, a tiny docile brown mouse with bright curious eyes] holding a sweet modak pastry near Ganesha's jeweled anklet, serene warm temple glow, peaceful depth of field."
+  },
+  {
+   "text": "Can you tame your restless thoughts the way Ganesha tamed his mouse?",
+   "mood": "reveal",
+   "screen": "[Lord Ganesha, the radiant elephant-headed deity with four arms, bright yellow silk robes, and a glowing golden crown] looking forward with gentle compassionate eyes, sitting gracefully beside his loyal mouse mount, celestial cosmic background."
+  }
+ ]
+}
