@@ -1,0 +1,9 @@
+_render/
+out/
+*.mp4
+*.mp3
+*.wav
+__pycache__/
+token.json
+client_secret.json
+secrets/
