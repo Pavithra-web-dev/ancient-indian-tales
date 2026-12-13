@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Could one warrior really end the great Mahabharata war in under one minute?",
+   "mood": "suspense",
+   "screen": "Dramatic close-up of [Barbarika, a young muscular warrior with glowing eyes, ornate golden armor, and three radiant arrows in a quiver], staring fiercely toward a massive battlefield under a burning sunset, cinematic low angle lighting."
+  },
+  {
+   "text": "Meet Barbarika, the grandson of the mighty warrior Bhima.",
+   "mood": "calm",
+   "screen": "Medium shot of [Barbarika, a young muscular warrior with glowing eyes, ornate golden armor, and three radiant arrows in a quiver] standing proudly in a lush forest clearing, sunlight reflecting off his polished armor, confident expression."
+  },
+  {
+   "text": "Lord Shiva granted him three divine arrows that could seek and destroy every enemy instantly.",
+   "mood": "reveal",
+   "screen": "Wide shot of [Barbarika, a young muscular warrior with glowing eyes, ornate golden armor, and three radiant arrows in a quiver] drawing a glowing crimson arrow, magical red light tracing paths toward thousands of distant leaves."
+  },
+  {
+   "text": "Barbarika vowed to his mother that he would only fight for whichever army was losing.",
+   "mood": "calm",
+   "screen": "Warm medium shot of [Barbarika, a young muscular warrior with glowing eyes, ornate golden armor, and three radiant arrows in a quiver] bowing respectfully before his mother inside a serene palace courtyard, gentle morning light."
+  },
+  {
+   "text": "But Lord Krishna, the supreme divine guide, saw a terrifying trap.",
+   "mood": "suspense",
+   "screen": "Intense close-up of [Lord Krishna, a serene divine avatar with dark blue skin, peacock feather crown, and yellow silk dhoti], his deep eyes filled with divine sorrow as he gazes across the Kurukshetra plains."
+  },
+  {
+   "text": "If Barbarika aided the losing army, the opposing side would immediately begin to lose.",
+   "mood": "suspense",
+   "screen": "Split screen vision showing chaotic battle lines shifting rapidly under stormy skies, banners of rival armies falling as mystical arrows streak across the dark clouds."
+  },
+  {
+   "text": "He would have to switch sides repeatedly until every single warrior was dead!",
+   "mood": "action",
+   "screen": "Haunting panoramic aerial view of a deserted battlefield covered in abandoned chariots and discarded golden armor beneath a blood-red moon, conveying utter devastation without graphic gore."
+  },
+  {
+   "text": "To prevent total destruction, Krishna asked Barbarika for the ultimate gift: his head.",
+   "mood": "reveal",
+   "screen": "Medium shot of [Lord Krishna, a serene divine avatar with dark blue skin, peacock feather crown, and yellow silk dhoti] dressed as a humble holy sage, extending his palm forward in solemn petition toward the warrior."
+  },
+  {
+   "text": "Smiling bravely, the noble prince offered his life to save the universe.",
+   "mood": "divine",
+   "screen": "Emotional close-up of [Barbarika, a young muscular warrior with glowing eyes, ornate golden armor, and three radiant arrows in a quiver] smiling peacefully with hands joined in prayer, surrounded by a radiant golden halo."
+  },
+  {
+   "text": "Krishna blessed his head to watch the entire epic war and be worshipped as Khatu Shyam.",
+   "mood": "divine",
+   "screen": "Low angle divine view of a glowing, sacred head crowned with jewels resting gracefully on a high mountain summit, overlooking distant rolling hills bathed in celestial light and falling flower petals."
+  },
+  {
+   "text": "Could you make the ultimate sacrifice to save the world?",
+   "mood": "calm",
+   "screen": "Stunning golden sunset over a peaceful sacred shrine in Rajasthan, glowing oil lamps flickering gently in the foreground as pilgrims bow reverently in silhouette."
+  }
+ ]
+}

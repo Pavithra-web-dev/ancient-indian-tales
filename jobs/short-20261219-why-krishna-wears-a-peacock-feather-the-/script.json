@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why does Lord Krishna, the supreme lord of the universe, always wear a simple peacock feather?",
+   "mood": "suspense",
+   "screen": "Extreme close-up of [Lord Krishna (young boy with dark blue skin, radiant smile, glowing yellow silk garments, delicate earrings)] gazing softly, a single iridescent peacock feather glowing atop his dark curls, dramatic contrast lighting."
+  },
+  {
+   "text": "According to timeless legends, young Krishna plays his bamboo flute in the sacred forest of Vrindavan.",
+   "mood": "divine",
+   "screen": "Side view of [Lord Krishna (young boy with dark blue skin, radiant smile, glowing yellow silk garments, delicate earrings)] standing barefoot on soft moss, playing a carved golden bamboo flute beside a sparkling forest river."
+  },
+  {
+   "text": "The divine music is so enchanting that the entire jungle falls completely still.",
+   "mood": "calm",
+   "screen": "Wide shot of ancient banyan trees and blooming lotus blossoms, gentle deer and colorful songbirds standing motionless in awe under golden beams of morning sunlight filtering through mist."
+  },
+  {
+   "text": "Overcome with joy, a flock of majestic peacocks begins dancing in pure ecstasy.",
+   "mood": "action",
+   "screen": "Low-angle shot of wild peacocks fanning out their magnificent iridescent green and blue tails, twirling joyously on flower-strewn grass as [Lord Krishna (young boy with dark blue skin, radiant smile, glowing yellow silk garments, delicate earrings)] watches cheerfully."
+  },
+  {
+   "text": "Their leader, the Peacock King, dances with such fierce devotion that he weeps tears of spiritual bliss.",
+   "mood": "divine",
+   "screen": "Medium shot of [Peacock King (large magnificent bird with iridescent blue-green neck, emerald feathers, golden eyes)] bowing in rhythmic dance, a glistening tear rolling from its eye amidst swirling flower petals."
+  },
+  {
+   "text": "When the song ends, the peacock realizes he has no royal treasure to offer Krishna.",
+   "mood": "sad",
+   "screen": "Eye-level shot of [Peacock King (large magnificent bird with iridescent blue-green neck, emerald feathers, golden eyes)] lowering its head humbly before Krishna's lotus feet, looking deeply sorrowful in the dimming twilight."
+  },
+  {
+   "text": "With deep humility, the bird sheds his finest iridescent feathers at the Lord's feet.",
+   "mood": "reveal",
+   "screen": "Close-up of radiant, shimmering tail feathers dropping gently onto the green moss, glowing softly in the twilight before the divine feet of Krishna."
+  },
+  {
+   "text": "Touched by this selfless gift, Krishna gently tucks one feather into his hair.",
+   "mood": "divine",
+   "screen": "Close-up of [Lord Krishna (young boy with dark blue skin, radiant smile, glowing yellow silk garments, delicate earrings)] tenderly lifting a glowing feather with slender fingers and securing it into his dark crown curls."
+  },
+  {
+   "text": "He promises to wear it forever, proving God values loving devotion over gold.",
+   "mood": "divine",
+   "screen": "Medium shot of [Lord Krishna (young boy with dark blue skin, radiant smile, glowing yellow silk garments, delicate earrings)] smiling warmly down at [Peacock King (large magnificent bird with iridescent blue-green neck, emerald feathers, golden eyes)], golden halo shining."
+  },
+  {
+   "text": "Which sacred symbol of Lord Krishna do you find most beautiful?",
+   "mood": "calm",
+   "screen": "Atmospheric wide portrait of [Lord Krishna (young boy with dark blue skin, radiant smile, glowing yellow silk garments, delicate earrings)] holding his flute, peacock feather shining brightly against a starry twilight sky."
+  }
+ ]
+}

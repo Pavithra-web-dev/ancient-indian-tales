@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Lord Brahma created the entire universe, yet why does almost nobody worship him?",
+   "mood": "suspense",
+   "screen": "Lord Brahma sitting quietly on a radiant lotus in deep cosmic darkness, looking wistful and neglected, majestic golden halo fading, soft glowing stars in the background, dramatic wide shot."
+  },
+  {
+   "text": "According to the Shiva Purana, Brahma and Lord Vishnu once clashed over who was truly supreme.",
+   "mood": "battle",
+   "screen": "[Lord Brahma (four-headed deity with crowns and white beards)] arguing heatedly with [Lord Vishnu (four-armed deity with blue skin in yellow silk)], swirling cosmic nebula background, tense atmosphere, medium side profile."
+  },
+  {
+   "text": "Suddenly, an endless pillar of blinding fire pierced the cosmic darkness.",
+   "mood": "divine",
+   "screen": "A colossal pillar of infinite golden flame exploding upward through black space, splitting cosmic clouds, blinding divine light illuminating nebulae, low-angle awe-inspiring wide view."
+  },
+  {
+   "text": "A booming divine voice challenged both deities to locate its top or bottom.",
+   "mood": "suspense",
+   "screen": "The infinite pillar of fire radiating golden shockwaves, tiny silhouettes of gods gazing upward in astonishment, divine celestial mist swirling, cinematic wide-angle shot."
+  },
+  {
+   "text": "[Lord Vishnu (four-armed deity with blue skin in yellow silk)] searched the bottom, failed, and humbly admitted defeat.",
+   "mood": "calm",
+   "screen": "[Lord Vishnu (four-armed deity with blue skin in yellow silk)] diving into a dark oceanic abyss, hands folded in humble surrender, dark glowing water, soft blue divine luminescence, medium shot."
+  },
+  {
+   "text": "Upward, [Lord Brahma (four-headed deity with crowns and white beards)] conspired with a falling flower to fake his success.",
+   "mood": "action",
+   "screen": "[Lord Brahma (four-headed deity with crowns and white beards)] soaring through starry galaxies, spotting a glowing white Ketaki blossom drifting downward, curious expression, vibrant ethereal lighting, close tracking shot."
+  },
+  {
+   "text": "Brahma presented the flower as a witness, proudly claiming he reached the very summit.",
+   "mood": "reveal",
+   "screen": "[Lord Brahma (four-headed deity with crowns and white beards)] triumphantly holding the glowing white Ketaki flower, haughty victorious smile, cosmic sky background, bright celestial illumination, medium shot."
+  },
+  {
+   "text": "Instantly, the blazing pillar shattered to reveal [Lord Shiva (radiant cosmic ascetic with matted locks and third eye)].",
+   "mood": "divine",
+   "screen": "The fiery column violently splitting in half with blinding crackling light, revealing [Lord Shiva (radiant cosmic ascetic with matted locks and third eye)], fierce expression, epic low-angle reveal."
+  },
+  {
+   "text": "Furious at the deceit, Shiva cursed Brahma: no mortal on Earth shall ever build him temples.",
+   "mood": "battle",
+   "screen": "[Lord Shiva (radiant cosmic ascetic with matted locks and third eye)] raising his hand in judgment, casting divine curse rays toward a cowering [Lord Brahma (four-headed deity with crowns and white beards)], dramatic contrasting shadows."
+  },
+  {
+   "text": "Truth triumphed over divine ego, leaving the universe's creator permanently unhonored.",
+   "mood": "sad",
+   "screen": "A solitary, ancient stone shrine standing abandoned on a misty mountain ridge, dusk sky with fading purple twilight, lonely atmosphere, wide cinematic shot."
+  },
+  {
+   "text": "Was Shiva's punishment fair, or was it far too harsh?",
+   "mood": "suspense",
+   "screen": "Close-up of [Lord Brahma (four-headed deity with crowns and white beards)] gazing into the void with solemn, reflective eyes, soft rim lighting, fading cosmic dust, emotional and contemplative view."
+  }
+ ]
+}

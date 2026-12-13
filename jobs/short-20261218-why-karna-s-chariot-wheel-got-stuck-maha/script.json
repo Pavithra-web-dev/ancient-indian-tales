@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why does the invincible warrior Karna lose his chariot wheel at the most critical moment of his life?",
+   "mood": "suspense",
+   "screen": "Extreme close-up of [Karna (warrior prince with glowing golden skin, radiant earrings, and fierce dark eyes)] staring downward in utter shock as his chariot tilts sideways under dramatic dark storm clouds."
+  },
+  {
+   "text": "According to the Mahabharata, this disaster is no accident, but the return of a deadly curse.",
+   "mood": "reveal",
+   "screen": "Wide angle view of an ancient parchment glowing with mystical Sanskrit glyphs, floating above a mist-covered ancient Indian forest illuminated by ethereal amber light."
+  },
+  {
+   "text": "Years earlier, young Karna practices archery deep inside a quiet forest.",
+   "mood": "calm",
+   "screen": "Young [Karna (warrior prince with glowing golden skin, radiant earrings, and athletic build)] drawing a golden longbow among towering banyan trees with soft golden sunbeams filtering through leaves."
+  },
+  {
+   "text": "Hearing a rustle, he blindly fires an arrow, expecting a wild deer.",
+   "mood": "action",
+   "screen": "Dynamic medium shot of [Karna (warrior prince with glowing golden skin, radiant earrings, and athletic build)] releasing a luminous feathered arrow into dense thickets under dim forest shadows."
+  },
+  {
+   "text": "Instead, his arrow strikes the beloved calf of a poor Brahmin priest.",
+   "mood": "sad",
+   "screen": "Tearful [Brahmin priest (frail elderly sage with gray beard, white cloth, and sacred thread)] kneeling on mossy ground, gently cradling a white calf with Karna frozen in guilt nearby."
+  },
+  {
+   "text": "Grief-stricken, the holy man curses him: 'When you face your greatest enemy, the earth will swallow your chariot wheel!'",
+   "mood": "suspense",
+   "screen": "Low angle of [Brahmin priest (frail elderly sage with gray beard, white cloth, and sacred thread)] raising trembling hands toward heaven, surrounded by swirling mystical red sparks and thunderous twilight skies."
+  },
+  {
+   "text": "Decades later, Karna duels his ultimate rival, Arjuna, on the dusty battlefield of Kurukshetra.",
+   "mood": "battle",
+   "screen": "Epic wide shot of two mighty golden war chariots charging across a vast, dusty plain beneath an apocalyptic orange sky, war banners whipping in the wind."
+  },
+  {
+   "text": "Right as Karna prepares the final shot, the earth opens and traps his wheel.",
+   "mood": "suspense",
+   "screen": "Close-up of a massive carved wooden chariot wheel suddenly sinking deep into cracked, churning earth, surrounded by trembling soil and rising dust plumes."
+  },
+  {
+   "text": "He dismounts to lift it, powerless against the weight of his own past karma.",
+   "mood": "sad",
+   "screen": "Full shot of [Karna (warrior prince with glowing golden skin, radiant earrings, and athletic build)] straining desperately with both hands to heave the stuck wheel from the unyielding ground."
+  },
+  {
+   "text": "Did fate ruin Karna, or did his own forgotten mistakes destroy him?",
+   "mood": "divine",
+   "screen": "Cinematic portrait of [Karna (warrior prince with glowing golden skin, radiant earrings, and determined eyes)] looking back over his shoulder toward the viewer as golden dusk light illuminates his profile."
+  }
+ ]
+}

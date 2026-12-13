@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Did you know the mighty monkey-god Hanuman once completely forgot his own infinite strength?",
+   "mood": "suspense",
+   "screen": "Low-angle shot of [Hanuman (magnificent golden monkey warrior with glowing eyes and red silk dhoti)] looking down at his own trembling hands with bewilderment and self-doubt, set against a dark starry sky."
+  },
+  {
+   "text": "By the end, you will discover the surprising curse behind his forgotten divine power!",
+   "mood": "reveal",
+   "screen": "Wide dramatic view of [Hanuman (divine golden monkey child with radiant eyes and red cloth)] flying playfully over glowing mountain peaks at sunrise, golden rays bursting around his joyful face."
+  },
+  {
+   "text": "According to the Valmiki Ramayana, young [Hanuman (divine golden monkey child with radiant eyes and red cloth)] possessed unstoppable celestial powers.",
+   "mood": "divine",
+   "screen": "Medium shot of [Hanuman (divine golden monkey child with radiant eyes and red cloth)] sitting playfully atop an ancient banyan tree branch, holding a glowing celestial fruit, eyes full of boundless wonder."
+  },
+  {
+   "text": "Being mischievous, the little monkey constantly disturbed the holy sages meditating in the forest.",
+   "mood": "calm",
+   "screen": "Eye-level shot of ancient bearded sages sitting cross-legged in deep meditation under forest trees, while [Hanuman (divine golden monkey child with radiant eyes and red cloth)] sneaks playfully behind them through lush foliage."
+  },
+  {
+   "text": "He playfully blew out their sacred fires and hid their holy prayer items.",
+   "mood": "action",
+   "screen": "Close-up of [Hanuman (divine golden monkey child with radiant eyes and red cloth)] playfully puffing his cheeks to blow out a sacred fire on a stone altar, sparks swirling into the cool evening air."
+  },
+  {
+   "text": "Because the divine child was indestructible, the sages could not punish him with force.",
+   "mood": "suspense",
+   "screen": "Wide shot of venerable Hindu sages with long white beards standing together beside their forest hermitage, raising open palms gently toward the giggling young Hanuman hovering above them in mid-air."
+  },
+  {
+   "text": "So, to teach him humility, the sages placed a unique curse upon him.",
+   "mood": "suspense",
+   "screen": "Dramatic medium shot of an elder sage with flowing silver hair chanting solemn words, his hand outstretched with glowing spiritual light washing toward [Hanuman (divine golden monkey child with radiant eyes and red cloth)]."
+  },
+  {
+   "text": "Hanuman would forget his immense strength until someone worthy reminded him of his true glory!",
+   "mood": "reveal",
+   "screen": "Close-up on the face of [Hanuman (divine golden monkey child with radiant eyes and red cloth)] as a faint mystical mist covers his eyes, his expression shifting from cheeky mischief to quiet innocence."
+  },
+  {
+   "text": "Decades later, facing an impossible ocean leap to find Princess Sita, Hanuman stood silent, believing he was ordinary.",
+   "mood": "sad",
+   "screen": "Wide cinematic shot of [Hanuman (magnificent golden monkey warrior with glowing eyes and red silk dhoti)] standing on the edge of a stormy ocean cliff, gazing helplessly across endless crashing waves."
+  },
+  {
+   "text": "Only when the wise bear king Jambavan praised his divine greatness did Hanuman's colossal power awaken instantly!",
+   "mood": "action",
+   "screen": "Epic low-angle shot of [Hanuman (magnificent golden monkey warrior with glowing eyes and red silk dhoti)] expanding into a towering giant, muscles blazing with divine golden lightning beside the cheering bear king Jambavan."
+  },
+  {
+   "text": "Have you ever needed someone else to believe in you before discovering your true power?",
+   "mood": "divine",
+   "screen": "Majestic medium close-up of [Hanuman (magnificent golden monkey warrior with glowing eyes and red silk dhoti)] folding his palms in reverence, divine golden light radiating around his serene, confident face."
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "How do you destroy an evil king who literally cannot die?",
+   "mood": "suspense",
+   "screen": "Extreme close-up of [Hiranyakashipu (golden-armored demon king with sharp fangs, wild black mane, and fiery red eyes)] laughing arrogantly on an obsidian throne, lit by eerie crimson palace flames, low angle view."
+  },
+  {
+   "text": "Demon king Hiranyakashipu wins a boon: no god, human, or beast can kill him.",
+   "mood": "divine",
+   "screen": "[Hiranyakashipu (golden-armored demon king with sharp fangs, wild black mane, and fiery red eyes)] kneeling before a radiant celestial deity who bestows a shimmering golden forcefield across an ancient temple courtyard."
+  },
+  {
+   "text": "He cannot perish indoors or outdoors, day or night, on ground or sky.",
+   "mood": "suspense",
+   "screen": "[Hiranyakashipu (golden-armored demon king with sharp fangs, wild black mane, and fiery red eyes)] levitating above his fortress parapet against thunderclouds, raising an iron mace as frightened soldiers bow below."
+  },
+  {
+   "text": "Yet his young son Prahlada stays fiercely devoted to Lord Vishnu, the preserver.",
+   "mood": "calm",
+   "screen": "[Prahlada (young boy devotee in simple silk robes, glowing with serene devotion and innocent eyes)] sitting peacefully in prayer amid glowing blue lotuses inside a decadent golden corridor."
+  },
+  {
+   "text": "Enraged, the tyrant strikes a pillar, roaring, \"Is your god inside this rock?\"",
+   "mood": "battle",
+   "screen": "[Hiranyakashipu (golden-armored demon king with sharp fangs, wild black mane, and fiery red eyes)] smashing a massive marble pillar with his spiked weapon, violent shockwaves and cracks appearing across stone."
+  },
+  {
+   "text": "The pillar shatters, revealing Narasimha: Lord Vishnu’s avatar, half-man and half-lion!",
+   "mood": "reveal",
+   "screen": "[Narasimha (divine half-man half-lion avatar with blazing golden mane, lion face, muscular human torso, and sharp claws)] bursting through exploding white marble, roaring with majestic intensity amid blinding golden light."
+  },
+  {
+   "text": "According to the Bhagavata Purana, Narasimha outsmarts the demon's impossible shield.",
+   "mood": "suspense",
+   "screen": "[Narasimha (divine half-man half-lion avatar with blazing golden mane, lion face, muscular human torso, and sharp claws)] lunging forward with divine swiftness, gripping [Hiranyakashipu (golden-armored demon king with sharp fangs, wild black mane, and fiery red eyes)] mid-air."
+  },
+  {
+   "text": "He drags the king to the palace doorway: neither inside nor outdoors.",
+   "mood": "action",
+   "screen": "[Narasimha (divine half-man half-lion avatar with blazing golden mane, lion face, muscular human torso, and sharp claws)] standing decisively beneath the grand threshold arch of the palace gates under dramatic shadows."
+  },
+  {
+   "text": "At twilight, he lifts him onto his lap: neither earth nor sky.",
+   "mood": "reveal",
+   "screen": "Wide shot of the palace entrance at purple and orange sunset, as [Narasimha (divine half-man half-lion avatar with blazing golden mane, lion face, muscular human torso, and sharp claws)] holds the immobilized demon king."
+  },
+  {
+   "text": "With sharp claws, divine justice ends the tyrant without breaking any rule.",
+   "mood": "action",
+   "screen": "[Narasimha (divine half-man half-lion avatar with blazing golden mane, lion face, muscular human torso, and sharp claws)] raising glowing golden paws in victory, celestial flowers raining down from dusky twilight skies."
+  },
+  {
+   "text": "Truth always finds a way—would you stand brave like Prahlada?",
+   "mood": "divine",
+   "screen": "[Prahlada (young boy devotee in simple silk robes, glowing with serene devotion and innocent eyes)] folding hands reverently toward [Narasimha (divine half-man half-lion avatar with blazing golden mane, lion face, muscular human torso, and sharp claws)], who gazes back gently."
+  }
+ ]
+}
