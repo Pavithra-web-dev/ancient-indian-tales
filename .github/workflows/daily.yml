@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "15 2 * * *"    # 7:45 AM India time
     - cron: "40 9 * * *"    # backup
+    - cron: "7 14 * * *"    # backup (GitHub sometimes skips scheduled runs)
+    - cron: "37 19 * * *"   # backup
   workflow_dispatch:
     inputs:
       mode:
