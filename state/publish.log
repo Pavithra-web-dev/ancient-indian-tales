@@ -1,1 +1,16 @@
 2026-12-12 17:55 IST  UPLOADED short-20261213-why-does-lord-ganesha-have-a-broken-tusk -> https://youtu.be/LDNyHT0cbEI (goes live Sun 13 Dec, 05:45 AM IST)
+2026-12-13 21:22 IST  UPLOADED long-20261214-why-did-lord-shiva-drink-poison-the-full -> https://youtu.be/Tdb0Lr9NxO0 (goes live Mon 14 Dec, 05:30 AM IST)
+2026-12-13 21:22 IST    long-20261214-why-did-lord-shiva-drink-poison-the-full: thumbnail upload skipped (<HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=Tdb0Lr9NxO0&alt=json&uploadType=media returned "The authe)
+2026-12-13 21:25 IST  FAILED short-20261214-why-is-shiva-s-throat-blue-the-legend-of
+Traceback (most recent call last):
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 502, in main
+    video, chapters = build_video(name, meta, ledger)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 315, in build_video
+    run([py, os.path.join(ROOT, "pipeline", "make_video.py"), s])
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 81, in run
+    subprocess.run(cmd, check=True, **kw)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/ancient-indian-tales/ancient-indian-tales/pipeline/make_video.py', '/home/runner/work/_temp/render/short-20261214-why-is-shiva-s-throat-blue-the-legend-of/script.json']' returned non-zero exit status 1.
+
