@@ -14,7 +14,8 @@ TOPICS = os.path.join(ROOT, "guide", "topics.json")
 AHEAD = int(os.environ.get("AHEAD_DAYS", "8"))
 MAX_NEW = int(os.environ.get("MAX_NEW", "6"))
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-MODELS = ["gemini-3.8-flash", "gemini-3.1-flash", "gemini-2.5-flash"]
+MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.5-flash", "gemini-flash-latest",
+          "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
 LONG_DAYS = {0, 2, 4}  # Mon, Wed, Fri
 
 STYLE_RULES = """
@@ -83,7 +84,7 @@ def gemini(prompt):
                 return json.loads(text)
             except urllib.error.HTTPError as e:
                 last = f"{model} HTTP {e.code}"
-                if e.code == 404:
+                if e.code in (404, 429):  # missing model or daily quota used: try the next model
                     break
                 time.sleep(20 * (attempt + 1))
             except Exception as e:
