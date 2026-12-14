@@ -15,3 +15,16 @@ Traceback (most recent call last):
 subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/ancient-indian-tales/ancient-indian-tales/pipeline/make_video.py', '/home/runner/work/_temp/render/short-20261214-why-is-shiva-s-throat-blue-the-legend-of/script.json']' returned non-zero exit status 1.
 
 2026-12-13 21:44 IST  UPLOADED short-20261214-why-is-shiva-s-throat-blue-the-legend-of -> https://youtu.be/yjUGoD0BfUE (goes live Mon 14 Dec, 05:45 AM IST)
+2026-12-14 06:58 IST  FAILED short-20261215-why-is-lord-hanuman-painted-bright-orang
+Traceback (most recent call last):
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 502, in main
+    video, chapters = build_video(name, meta, ledger)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 315, in build_video
+    run([py, os.path.join(ROOT, "pipeline", "make_video.py"), s])
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 81, in run
+    subprocess.run(cmd, check=True, **kw)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/ancient-indian-tales/ancient-indian-tales/pipeline/make_video.py', '/home/runner/work/_temp/render/short-20261215-why-is-lord-hanuman-painted-bright-orang/script.json']' returned non-zero exit status 1.
+
