@@ -55,3 +55,4 @@ Traceback (most recent call last):
     raise CalledProcessError(retcode, process.args,
 subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/ancient-indian-tales/ancient-indian-tales/pipeline/make_video.py', '/home/runner/work/_temp/render/short-20261218-why-karna-s-chariot-wheel-got-stuck-maha/script.json']' returned non-zero exit status 1.
 
+2026-12-17 03:48 IST  UPLOADED short-20261218-why-karna-s-chariot-wheel-got-stuck-maha -> https://youtu.be/MKS4iga57I8 (goes live Fri 18 Dec, 05:45 AM IST)
