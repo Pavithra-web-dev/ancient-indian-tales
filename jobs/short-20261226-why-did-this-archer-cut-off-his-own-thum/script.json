@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why did the greatest archer in ancient India cut off his own thumb with a smile?",
+   "mood": "suspense",
+   "screen": "Extreme close-up of [Ekalavya (young tribal archer with wild curly dark hair, simple deerskin wrap, beaded armband)] looking down with serene determination, holding a ceremonial bronze dagger, dark forest background, cinematic side lighting."
+  },
+  {
+   "text": "According to the Mahabharata, his unmatched talent terrified the royal court.",
+   "mood": "reveal",
+   "screen": "Medium shot of [Prince Arjuna (handsome young warrior prince with golden crown, silk garments, jeweled quiver)] staring in disbelief at seven golden arrows lodged perfectly together inside an open clearing."
+  },
+  {
+   "text": "A forest youth named Ekalavya begs master teacher Drona to teach him divine archery.",
+   "mood": "calm",
+   "screen": "Low angle shot of [Ekalavya (young tribal archer with wild curly dark hair, simple deerskin wrap, beaded armband)] bowing low with folded hands before [Master Drona (elderly ascetic teacher with long white beard, topknot hair, orange robes, sharp piercing eyes)] in a palace courtyard."
+  },
+  {
+   "text": "But Drona coldly rejects him because he is not a royal prince.",
+   "mood": "sad",
+   "screen": "Eye-level shot of [Master Drona (elderly ascetic teacher with long white beard, topknot hair, orange robes, sharp piercing eyes)] turning his back dismissively, while young royal students watch from behind marble pillars."
+  },
+  {
+   "text": "Undeterred, Ekalavya crafts a clay statue of Drona and practices day and night before it.",
+   "mood": "calm",
+   "screen": "Wide shot of [Ekalavya (young tribal archer with wild curly dark hair, simple deerskin wrap, beaded armband)] drawing a wooden bow in misty ancient woods before a detailed mud sculpture of Drona illuminated by soft sunlight."
+  },
+  {
+   "text": "Through pure devotion, his skill secretly surpasses even prince Arjuna, Drona's favorite pupil.",
+   "mood": "action",
+   "screen": "Dynamic shot of [Ekalavya (young tribal archer with wild curly dark hair, simple deerskin wrap, beaded armband)] releasing three arrows simultaneously into the canopy with impossible precision and speed."
+  },
+  {
+   "text": "When Drona discovers this wild master, he fears for Arjuna's promised glory.",
+   "mood": "suspense",
+   "screen": "Over-the-shoulder shot of [Master Drona (elderly ascetic teacher with long white beard, topknot hair, orange robes, sharp piercing eyes)] discovering the humble forest shrine, eyes wide with conflicted awe."
+  },
+  {
+   "text": "So, the guru demands a terrible teacher's fee: Ekalavya's right thumb.",
+   "mood": "reveal",
+   "screen": "Close-up of [Master Drona (elderly ascetic teacher with long white beard, topknot hair, orange robes, sharp piercing eyes)] raising one stern hand, casting a dramatic shadow across the forest clearing."
+  },
+  {
+   "text": "Without hesitation, Ekalavya slices it off and places it at his master's feet.",
+   "mood": "divine",
+   "screen": "Solemn medium shot of [Ekalavya (young tribal archer with wild curly dark hair, simple deerskin wrap, beaded armband)] kneeling peacefully, offering a wrapped silken cloth on fallen leaves, absolutely serene, no gore."
+  },
+  {
+   "text": "He lost his greatest weapon, but earned immortal fame for supreme loyalty.",
+   "mood": "calm",
+   "screen": "Wide atmospheric shot of [Ekalavya (young tribal archer with wild curly dark hair, simple deerskin wrap, beaded armband)] standing tall on a mountain cliff at sunset, a gentle glow surrounding his silhouette."
+  },
+  {
+   "text": "Was Drona unfair, or simply bound by duty? Tell us below.",
+   "mood": "suspense",
+   "screen": "Split screen showing [Master Drona (elderly ascetic teacher with long white beard, topknot hair, orange robes, sharp piercing eyes)] looking sorrowful beside [Ekalavya (young tribal archer with wild curly dark hair, simple deerskin wrap, beaded armband)] holding his bow left-handed."
+  }
+ ]
+}
