@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why did the noble princess Draupadi marry five brothers at once?",
+   "mood": "suspense",
+   "screen": "Close-up of [Draupadi (young Indian princess with lotus-shaped eyes, dark curly hair adorned with pearls, wearing crimson and gold royal robes)] looking outward with profound wonder and sorrow, dimly lit ancient palace courtyard background."
+  },
+  {
+   "text": "By the end, you will discover the secret behind this cosmic destiny.",
+   "mood": "reveal",
+   "screen": "Mystical cosmic backdrop swirling with gold and indigo celestial dust, revealing faint constellations of five warrior stars circling around a glowing celestial lotus flower, wide angle view."
+  },
+  {
+   "text": "According to the Mahabharata, Prince Arjuna wins Draupadi in an impossible archery test.",
+   "mood": "action",
+   "screen": "[Arjuna (handsome warrior prince with tan skin, athletic build, holding a curved golden bow, wearing ascetic forest garb)] drawing his bow upwards toward a spinning golden fish target over a shimmering pool, royal pavilion crowded with stunned kings."
+  },
+  {
+   "text": "The brothers excitedly bring her home, announcing they have brought back a special prize.",
+   "mood": "calm",
+   "screen": "[Arjuna (handsome warrior prince with tan skin, athletic build, holding a curved golden bow, wearing ascetic forest garb)] leading [Draupadi (young Indian princess with lotus-shaped eyes, dark curly hair adorned with pearls, wearing crimson and gold royal robes)] toward a humble thatched forest hermitage at twilight."
+  },
+  {
+   "text": "Without looking, their mother Kunti says, \"Whatever it is, share it equally together.\"",
+   "mood": "suspense",
+   "screen": "Inside the humble hut, [Kunti (graceful elder queen with silver-streaked hair in a simple bun, wearing a white cotton sari)] sits facing an oil lamp with her back turned to the door, hands folded in deep prayer."
+  },
+  {
+   "text": "A mother's word cannot be broken, but an older prophecy is already unfolding.",
+   "mood": "reveal",
+   "screen": "[Kunti (graceful elder queen with silver-streaked hair in a simple bun, wearing a white cotton sari)] turning around in sudden realization, gasping in shock as she sees [Draupadi (young Indian princess with lotus-shaped eyes, dark curly hair adorned with pearls, wearing crimson and gold royal robes)] standing before her."
+  },
+  {
+   "text": "In her past life, Draupadi prayed intensely to Lord Shiva for a perfect husband.",
+   "mood": "divine",
+   "screen": "A pious maiden sitting in deep meditation on snowy mountain rocks surrounded by burning sacrificial flames, praying reverently before an ancient stone lingam under a twilight sky."
+  },
+  {
+   "text": "In her eagerness, she repeated her request five times: \"Grant me a husband!\"",
+   "mood": "divine",
+   "screen": "[Lord Shiva (blue-throated ascetic god with matted locks holding a crescent moon, wearing a tiger skin, serene third eye)] manifesting from brilliant golden light, looking down at the praying maiden with a compassionate smile."
+  },
+  {
+   "text": "Lord Shiva granted her wish literally, promising five husbands in her next birth.",
+   "mood": "reveal",
+   "screen": "[Lord Shiva (blue-throated ascetic god with matted locks holding a crescent moon, wearing a tiger skin, serene third eye)] raising his right hand in divine blessing, radiating luminous beams of white and gold light that illuminate the snowy peaks."
+  },
+  {
+   "text": "Since no single man had every divine quality, the blessing divided into five brothers.",
+   "mood": "reveal",
+   "screen": "Five heroic Pandava brothers standing side by side in regal silhouettes upon a sunlit battlefield ridge, their armor glinting beneath dramatic golden clouds as destiny calls them forward."
+  },
+  {
+   "text": "Was Draupadi's unusual marriage a tragic mistake, or perfect divine justice?",
+   "mood": "suspense",
+   "screen": "Striking close-up of [Draupadi (young Indian princess with lotus-shaped eyes, dark curly hair adorned with pearls, wearing crimson and gold royal robes)] watching sacrificial temple fire flames rise, reflecting solemn resolve in her dark, expressive eyes."
+  }
+ ]
+}
