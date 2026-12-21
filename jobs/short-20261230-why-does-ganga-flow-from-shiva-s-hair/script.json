@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why does India’s holy river Ganga burst directly from Lord Shiva’s hair?",
+   "mood": "suspense",
+   "screen": "Dramatic close-up of [Lord Shiva (blue-skinned ascetic deity with matted locks, a crescent moon, a coiled serpent around his neck, wearing tiger-skin robes)], sparkling celestial water erupting powerfully from his wild hair, dark mystical mountain background, majestic lighting."
+  },
+  {
+   "text": "According to the Ramayana, King Bhagiratha prays to bring the celestial river down to earth.",
+   "mood": "calm",
+   "screen": "[King Bhagiratha (noble ancient Indian king dressed in simple ascetic saffron bark garments, bearded and devoted)] standing on one foot upon rugged Himalayan crags, arms raised in deep penance, warm golden sunrise breaking through morning mist, low-angle shot."
+  },
+  {
+   "text": "Goddess Ganga agrees, but proudly warns her crushing torrent will shatter the entire planet.",
+   "mood": "reveal",
+   "screen": "[Goddess Ganga (radiant celestial water deity in shimmering silver-white silks, riding atop waves)] looking down with a proud, haughty smile, massive oceanic waters surging across the starlit sky, wide celestial view, luminous blue and white light."
+  },
+  {
+   "text": "In panic, Bhagiratha begs Lord Shiva, the great ascetic god, to cushion her terrifying descent.",
+   "mood": "suspense",
+   "screen": "[King Bhagiratha (noble ancient Indian king dressed in simple ascetic saffron bark garments, bearded and devoted)] kneeling in desperate supplication before a towering meditating figure, snowy mountain backdrop, stormy overcast lighting, wide shot capturing epic scale."
+  },
+  {
+   "text": "Shiva stands upon the snowy Himalayas and unties his wild, matted locks.",
+   "mood": "divine",
+   "screen": "Full shot of [Lord Shiva (blue-skinned ascetic deity with matted locks, a crescent moon, a coiled serpent around his neck, wearing tiger-skin robes)] standing atop snow peaks, unbinding his dark cosmic coils of hair, serene expression, dramatic backlit clouds."
+  },
+  {
+   "text": "Ganga dives from heaven with roaring fury, plotting to sweep Shiva away beneath her waves.",
+   "mood": "action",
+   "screen": "A colossal celestial waterfall plunging straight down through the starry heavens, roaring white-water vortex heading directly toward a tiny mountain silhouette, epic vertical angle, blinding divine light, chaotic storm energy."
+  },
+  {
+   "text": "Instead, she gets completely trapped inside his endless, cosmic hair.",
+   "mood": "reveal",
+   "screen": "Close-up of the vast torrent colliding with the head of [Lord Shiva (blue-skinned ascetic deity with matted locks, a crescent moon, a coiled serpent around his neck, wearing tiger-skin robes)], waters swirling endlessly into tangled black locks, glowing mystical runes."
+  },
+  {
+   "text": "Not a single drop escapes until Bhagiratha begs the Lord for mercy.",
+   "mood": "suspense",
+   "screen": "Wide shot of [Lord Shiva (blue-skinned ascetic deity with matted locks, a crescent moon, a coiled serpent around his neck, wearing tiger-skin robes)] standing completely tranquil on dry Himalayan snow, not a drop falling, peaceful silent atmosphere, ethereal soft glow."
+  },
+  {
+   "text": "Shiva gently parts his strands, releasing her as peaceful, life-giving streams.",
+   "mood": "divine",
+   "screen": "[Lord Shiva (blue-skinned ascetic deity with matted locks, a crescent moon, a coiled serpent around his neck, wearing tiger-skin robes)] smiling gently, using his hand to untangle a few locks, [King Bhagiratha (noble ancient Indian king)] bowing gratefully nearby, warm golden light."
+  },
+  {
+   "text": "The humbled river flows to earth, purifying billions of souls forever.",
+   "mood": "calm",
+   "screen": "Gentle, sparkling crystalline river streams meandering softly through green valleys and rocky foothills, [Goddess Ganga (radiant celestial water deity in shimmering silver-white silks, riding atop waves)] smiling serenely in the water mist, vibrant panoramic landscape."
+  },
+  {
+   "text": "Was Shiva’s act about saving the earth, or taming her pride?",
+   "mood": "suspense",
+   "screen": "Iconic portrait of [Lord Shiva (blue-skinned ascetic deity with matted locks, a crescent moon, a coiled serpent around his neck, wearing tiger-skin robes)] in profile, Ganga shining like a silver jewel in his hair, twilight sky, thoughtful divine aura."
+  }
+ ]
+}
