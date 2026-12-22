@@ -83,3 +83,16 @@ subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x6
 2026-12-22 07:21 IST  nothing due today or tomorrow (10 queued for later)
 2026-12-22 15:30 IST  nothing due today or tomorrow (10 queued for later)
 2026-12-22 22:46 IST  nothing due today or tomorrow (10 queued for later)
+2026-12-23 01:56 IST  FAILED short-20261224-why-does-goddess-lakshmi-sit-on-a-lotus-
+Traceback (most recent call last):
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 502, in main
+    video, chapters = build_video(name, meta, ledger)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 315, in build_video
+    run([py, os.path.join(ROOT, "pipeline", "make_video.py"), s])
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 81, in run
+    subprocess.run(cmd, check=True, **kw)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/ancient-indian-tales/ancient-indian-tales/pipeline/make_video.py', '/home/runner/work/_temp/render/short-20261224-why-does-goddess-lakshmi-sit-on-a-lotus-/script.json']' returned non-zero exit status 1.
+
