@@ -96,3 +96,4 @@ Traceback (most recent call last):
     raise CalledProcessError(retcode, process.args,
 subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/ancient-indian-tales/ancient-indian-tales/pipeline/make_video.py', '/home/runner/work/_temp/render/short-20261224-why-does-goddess-lakshmi-sit-on-a-lotus-/script.json']' returned non-zero exit status 1.
 
+2026-12-23 05:31 IST  UPLOADED short-20261224-why-does-goddess-lakshmi-sit-on-a-lotus- -> https://youtu.be/xIMP-Jbhe5g (goes live Thu 24 Dec, 05:45 AM IST)
