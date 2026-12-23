@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Imagine asking God for supreme power, but a single slip of the tongue curses you to sleep for six months straight!",
+   "mood": "suspense",
+   "screen": "Close-up of [Kumbhakarna (towering giant demon with wild black hair, bronze skin, large curved fangs, and gold armlets)] fast asleep inside a massive shadowy cavern, snoring deeply, dramatic cave torches casting golden light, empty dark foreground."
+  },
+  {
+   "text": "In the Ramayana, the colossal demon Kumbhakarna meditates for centuries to win a wish from Lord Brahma, the creator god.",
+   "mood": "divine",
+   "screen": "Wide angle of [Kumbhakarna (towering giant demon with wild black hair, bronze skin, large curved fangs, and gold armlets)] standing motionless on one foot on a Himalayan peak, surrounded by blazing mystic fires and swirling mountain mist."
+  },
+  {
+   "text": "The gods panic, terrified the giant will demand immortality and conquer the cosmos.",
+   "mood": "suspense",
+   "screen": "Low angle view of celestial deities gathered in terror in heaven's golden courtyard, pointing fearful hands downward toward earth, stormy skies above, golden divine illumination clashing with dark shadows."
+  },
+  {
+   "text": "Desperate, they plead with Goddess Saraswati, the goddess of speech, to stop him.",
+   "mood": "divine",
+   "screen": "The gods kneeling before [Goddess Saraswati (luminous goddess with glowing fair skin, pristine white sari, serene smile, holding a veena)] in a celestial garden of white lotuses, pleading with joined hands under radiant moonlight."
+  },
+  {
+   "text": "When Brahma appears to grant his wish, Kumbhakarna opens his mouth to demand the throne of heaven.",
+   "mood": "suspense",
+   "screen": "High angle shot of [Lord Brahma (four-headed creator god with long white beard, golden crowns, glowing halo, and pink lotus throne)] floating down from golden clouds before the kneeling [Kumbhakarna (towering giant demon with wild black hair, bronze skin, large curved fangs, and gold armlets)]."
+  },
+  {
+   "text": "But at that crucial second, Saraswati secretly sits upon the giant's tongue.",
+   "mood": "reveal",
+   "screen": "Extreme close-up of [Goddess Saraswati (luminous goddess with glowing fair skin, pristine white sari, serene smile, holding a veena)] dissolving into glowing golden starlight, gently entering the open mouth of [Kumbhakarna (towering giant demon with wild black hair, bronze skin, large curved fangs, and gold armlets)]."
+  },
+  {
+   "text": "Instead of asking for heaven's throne, Kumbhakarna accidentally blurts out a wish for endless, uninterrupted sleep!",
+   "mood": "reveal",
+   "screen": "Close-up profile of [Kumbhakarna (towering giant demon with wild black hair, bronze skin, large curved fangs, and gold armlets)] speaking in shock with wide eyes as glowing sacred syllables float out from his lips into the air."
+  },
+  {
+   "text": "Brahma instantly grants it, trapping the shocked giant in deep slumber.",
+   "mood": "divine",
+   "screen": "Medium shot of [Lord Brahma (four-headed creator god with long white beard, golden crowns, glowing halo, and pink lotus throne)] smiling knowingly and raising his right hand in divine blessing, beams of golden light enveloping the sleepy giant."
+  },
+  {
+   "text": "After heartbreaking pleas from his family, Brahma allows him to awaken for just one day every six months.",
+   "mood": "sad",
+   "screen": "Wide dramatic scene of demon warriors fruitlessly blowing conches and trumpets beside the collapsed, deeply slumbering [Kumbhakarna (towering giant demon with wild black hair, bronze skin, large curved fangs, and gold armlets)] inside a grand palace chamber."
+  },
+  {
+   "text": "Was this legendary blunder an accident, or clever divine justice?",
+   "mood": "calm",
+   "screen": "Majestic medium shot of [Goddess Saraswati (luminous goddess with glowing fair skin, pristine white sari, serene smile, holding a veena)] looking down from celestial clouds with a knowing smile toward the sleeping giant world below."
+  }
+ ]
+}
