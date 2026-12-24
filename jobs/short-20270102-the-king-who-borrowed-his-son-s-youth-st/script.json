@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Could a king truly borrow his own son's youth just to escape old age?",
+   "mood": "suspense",
+   "screen": "Extreme close-up of [King Yayati (tall monarch with a golden crown, deep wrinkles, piercing gray eyes, trembling hands)] staring at his aged hands in disbelief, dark palace chamber, dramatic torchlight, low angle."
+  },
+  {
+   "text": "According to the Mahabharata, King Yayati receives a curse that turns his body instantly decrepit.",
+   "mood": "sad",
+   "screen": "Wide shot of [King Yayati (tall monarch with a golden crown, deep wrinkles, piercing gray eyes, trembling hands)] collapsing beside his ornate throne, surrounded by floating mystical ash, dim chamber lighting, somber atmosphere."
+  },
+  {
+   "text": "Terrified of losing earthly pleasures, Yayati begs his five sons to trade bodies with him.",
+   "mood": "suspense",
+   "screen": "Eye-level shot of [King Yayati (tall monarch with a golden crown, deep wrinkles, piercing gray eyes, trembling hands)] reaching pleading hands toward his princes in a royal marble court, tense shadows, worried faces."
+  },
+  {
+   "text": "While four elder sons refuse, his youngest son, Puru, selflessly offers his own glowing youth.",
+   "mood": "divine",
+   "screen": "Medium shot of [Prince Puru (athletic young prince in saffron silk dhoti, golden armlets, humble expression, dark wavy hair)] bowing respectfully with folded hands, warm divine rays illuminating his face, serene court setting."
+  },
+  {
+   "text": "In a flash, Puru becomes a hunched elder, while Yayati walks away young and radiant.",
+   "mood": "reveal",
+   "screen": "Wide dynamic angle showing a swirling vortex of golden light transferring between the two figures, [Prince Puru] rapidly aging while [King Yayati] stands tall with youthful black hair, luminous magical glow."
+  },
+  {
+   "text": "For a thousand years, the king chases pleasures, but his inner hunger only grows.",
+   "mood": "sad",
+   "screen": "High-angle shot of [King Yayati (rejuvenated monarch in glittering silk robes, crowned, restless gaze)] seated alone in a lavish feast hall filled with gold vessels, brooding expression, cold blue evening shadows."
+  },
+  {
+   "text": "Yayati finally realizes desire is like fire; feeding it only makes the blaze burn wilder.",
+   "mood": "reveal",
+   "screen": "Close-up of [King Yayati (rejuvenated monarch in glittering silk robes, crowned, restless gaze)] staring into a sacred fire pit on a royal balcony, orange flames reflecting in his pensive, sorrowful eyes."
+  },
+  {
+   "text": "Overcome with shame, he returns Puru's youth and crowns him the supreme emperor.",
+   "mood": "divine",
+   "screen": "Low-angle shot of [King Yayati] placing a radiant imperial crown upon the restored [Prince Puru (athletic young prince in saffron silk dhoti, golden armlets, dark wavy hair)], cheering assembly, golden celebratory lighting."
+  },
+  {
+   "text": "Giving up his throne, Yayati enters the silent forest to seek true spiritual peace.",
+   "mood": "calm",
+   "screen": "Wide panoramic shot of [King Yayati (now wearing simple brown hermit robes, walking stick, calm face)] walking into a sunlit green forest with grazing deer, soft morning mist, peaceful upward angle."
+  },
+  {
+   "text": "Would you ever sacrifice your own youth for someone you love?",
+   "mood": "suspense",
+   "screen": "Close-up portrait of [Prince Puru (athletic young prince in saffron silk dhoti, golden armlets, dark wavy hair)] looking forward with serene determination, glowing sunset sky behind him, warm cinematic rim lighting."
+  }
+ ]
+}
