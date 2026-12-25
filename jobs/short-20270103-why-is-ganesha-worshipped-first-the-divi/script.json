@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why must every Hindu prayer start with Ganesha, the elephant-headed god of wisdom, before any other deity?",
+   "mood": "suspense",
+   "screen": "Close-up dramatic angle of [Ganesha (young plump boy with an elephant head, curved white tusk, glowing yellow dhoti)], his golden crown sparkling under celestial light, wise eyes looking directly ahead."
+  },
+  {
+   "text": "According to the Shiva Purana, the gods once argued over who deserved the highest honor of first worship.",
+   "mood": "divine",
+   "screen": "Wide shot of Mount Kailash under a starry twilight sky, where radiant devas gather on glowing clouds, whispering and looking toward the sacred mountain throne."
+  },
+  {
+   "text": "To decide, Lord Shiva announced a cosmic race between his two sons.",
+   "mood": "divine",
+   "screen": "Medium shot of [Lord Shiva (ash-smeared ascetic god with matted locks, crescent moon, blue throat, wearing tiger skin)] raising his trident calmly, seated beside glowing [Goddess Parvati (radiant goddess in red silk sari, golden crown, warm maternal smile)]."
+  },
+  {
+   "text": "Whoever circled the entire universe three times and returned first would win.",
+   "mood": "suspense",
+   "screen": "Cosmic view of swirling galaxies, nebulae, and glowing golden planets spinning in deep space, framed by ethereal clouds of Mount Kailash in the foreground."
+  },
+  {
+   "text": "Kartikeya, the warrior god, instantly shot into the stars atop his swift golden peacock.",
+   "mood": "action",
+   "screen": "Dynamic low-angle shot of [Kartikeya (athletic youthful warrior prince with golden spear and armor)] soaring into outer space on a majestic emerald and golden peacock, leaving a streak of starlight."
+  },
+  {
+   "text": "Ganesha, riding only a tiny mouse, seemed to have no chance at all.",
+   "mood": "calm",
+   "screen": "Medium ground-level shot of [Ganesha (young plump boy with an elephant head, curved white tusk, glowing yellow dhoti)] looking down thoughtfully at [Mooshak (tiny clever gray mouse with bright eyes and tiny golden saddle)]."
+  },
+  {
+   "text": "But instead of flying into space, clever Ganesha calmly walked around his parents three times.",
+   "mood": "reveal",
+   "screen": "Eye-level shot of [Ganesha (young plump boy with an elephant head, curved white tusk, glowing yellow dhoti)] folding his hands in reverence, slowly circling [Lord Shiva (ash-smeared ascetic god with matted locks, crescent moon, blue throat, wearing tiger skin)] and [Goddess Parvati (radiant goddess in red silk sari, golden crown, warm maternal smile)]."
+  },
+  {
+   "text": "He smiled and explained, 'My parents contain the entire universe within them.'",
+   "mood": "divine",
+   "screen": "Warm close-up of [Ganesha (young plump boy with an elephant head, curved white tusk, glowing yellow dhoti)] touching the feet of his parents, bathed in divine golden light and shower of heavenly lotus petals."
+  },
+  {
+   "text": "Moved to tears by his wisdom, Shiva declared Ganesha the winner.",
+   "mood": "reveal",
+   "screen": "Medium shot of [Lord Shiva (ash-smeared ascetic god with matted locks, crescent moon, blue throat, wearing tiger skin)] smiling proudly, placing a loving hand on the elephant head of his son."
+  },
+  {
+   "text": "Shiva decreed that no ritual on Earth will ever succeed without worshipping Ganesha first.",
+   "mood": "divine",
+   "screen": "Grand wide view of sacred lamps burning in an ancient stone temple, smoke of incense rising toward an altar adorned with fresh red hibiscus flowers and sweet modaks."
+  },
+  {
+   "text": "Would you have thought of Ganesha's clever answer?",
+   "mood": "calm",
+   "screen": "Frontal portrait of [Ganesha (young plump boy with an elephant head, curved white tusk, glowing yellow dhoti)] gently blessing the viewer with his raised hand, holding a bowl of sweets in the other."
+  }
+ ]
+}
