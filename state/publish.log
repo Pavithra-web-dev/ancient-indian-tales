@@ -128,3 +128,4 @@ Traceback (most recent call last):
     raise CalledProcessError(retcode, process.args,
 subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/ancient-indian-tales/ancient-indian-tales/pipeline/make_video.py', '/home/runner/work/_temp/render/short-20261228-why-did-ravana-have-10-heads-the-secret-/script.json']' returned non-zero exit status 1.
 
+2026-12-27 04:37 IST  UPLOADED short-20261228-why-did-ravana-have-10-heads-the-secret- -> https://youtu.be/zmUw7H_Y0Pc (goes live Mon 28 Dec, 05:45 AM IST)
