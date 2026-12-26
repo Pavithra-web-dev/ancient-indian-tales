@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why do millions of people feed black crows before honoring their departed ancestors?",
+   "mood": "suspense",
+   "screen": "A close-up shot of a glossy black crow perched on an ancient stone wall beside an earthenware bowl of white rice, misty morning sunlight, mysterious and solemn atmosphere."
+  },
+  {
+   "text": "The answer hides in a thrilling story from the ancient Ramayana.",
+   "mood": "calm",
+   "screen": "An ancient parchment manuscript glowing faintly with divine golden light beneath lush forest trees, camera slowly tilting up toward a tranquil clearing at sunrise."
+  },
+  {
+   "text": "A demigod disguised as a crow once dared to test Lord Rama.",
+   "mood": "suspense",
+   "screen": "[Jayanta as a crow, a large glossy black crow with intelligent glowing amber eyes] perches quietly on a high branch, glaring intently down into a lush green forest grove."
+  },
+  {
+   "text": "He attacked Princess Sita, triggering Rama's fierce anger.",
+   "mood": "action",
+   "screen": "[Jayanta as a crow, a large glossy black crow with intelligent glowing amber eyes] swoops down suddenly past [Princess Sita, an elegant woman in simple forest attire with gentle grace], who gasps in alarm."
+  },
+  {
+   "text": "Rama unleashed a blade of grass enchanted with cosmic power.",
+   "mood": "action",
+   "screen": "[Lord Rama, a noble warrior prince with radiant dusky-blue skin and calm intensity] draws a simple glowing blade of sacred grass on his bowstring, radiating blinding golden sparks."
+  },
+  {
+   "text": "The terrified crow fled the universe, but no god could protect him.",
+   "mood": "suspense",
+   "screen": "[Jayanta as a crow, a large glossy black crow with intelligent glowing amber eyes] flies in frantic panic across swirling celestial clouds, pursued relentlessly by a streak of golden divine energy."
+  },
+  {
+   "text": "Exhausted, the bird fell at Rama's feet, begging for mercy.",
+   "mood": "sad",
+   "screen": "[Jayanta as a crow, a large glossy black crow with intelligent glowing amber eyes] bows his head low in the forest dust before the feet of [Lord Rama, a noble warrior prince with radiant dusky-blue skin]."
+  },
+  {
+   "text": "Merciful Rama spared his life and granted him a sacred boon.",
+   "mood": "divine",
+   "screen": "[Lord Rama, a noble warrior prince with radiant dusky-blue skin] extends a gentle open palm in blessing, soft warm ethereal light illuminating the bowing crow in the peaceful forest."
+  },
+  {
+   "text": "Food offered to crows would instantly reach departed ancestors in the afterlife.",
+   "mood": "reveal",
+   "screen": "A steaming leaf plate of offered rice and sesame seeds, as transparent spiritual silhouettes of ancestors smile gently in the warm golden mist above the feeding bird."
+  },
+  {
+   "text": "The Garuda Purana explains that crows serve as messengers between the living and the dead.",
+   "mood": "divine",
+   "screen": "A dramatic wide shot of a solitary crow taking flight across a twilight horizon bridging lush earthly terrain on one side and a mystic celestial realm on the other."
+  },
+  {
+   "text": "So when a crow takes your food, could it be a visitor from the other side?",
+   "mood": "reveal",
+   "screen": "Extreme close-up of a lone crow turning its head sharply toward the camera, its dark eyes reflecting warm ancestral light, empty dark space in the lower frame."
+  }
+ ]
+}
