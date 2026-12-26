@@ -113,3 +113,18 @@ subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x6
 2026-12-26 05:04 IST  nothing due today or tomorrow (10 queued for later)
 2026-12-26 14:15 IST  nothing due today or tomorrow (10 queued for later)
 2026-12-26 21:26 IST  nothing due today or tomorrow (10 queued for later)
+2026-12-27 00:53 IST  UPLOADED long-20261228-why-did-gandhari-curse-krishna-the-fall- -> https://youtu.be/TvKcr9MWBjw (goes live Mon 28 Dec, 05:30 AM IST)
+2026-12-27 00:53 IST    long-20261228-why-did-gandhari-curse-krishna-the-fall-: thumbnail upload skipped (<HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=TvKcr9MWBjw&alt=json&uploadType=media returned "The authe)
+2026-12-27 01:01 IST  FAILED short-20261228-why-did-ravana-have-10-heads-the-secret-
+Traceback (most recent call last):
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 502, in main
+    video, chapters = build_video(name, meta, ledger)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 315, in build_video
+    run([py, os.path.join(ROOT, "pipeline", "make_video.py"), s])
+  File "/home/runner/work/ancient-indian-tales/ancient-indian-tales/cloud/run_due.py", line 81, in run
+    subprocess.run(cmd, check=True, **kw)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/ancient-indian-tales/ancient-indian-tales/pipeline/make_video.py', '/home/runner/work/_temp/render/short-20261228-why-did-ravana-have-10-heads-the-secret-/script.json']' returned non-zero exit status 1.
+
