@@ -1,0 +1,580 @@
+{
+ "format": "long",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "pitch": "+0Hz",
+ "captions": "none",
+ "beats": [
+  {
+   "text": "How did a helpless newborn baby escape the most guarded dungeon in all of ancient India?",
+   "mood": "suspense",
+   "screen": "Extreme close-up of [Baby Krishna (divine infant with dark cloud-blue skin, lotus-shaped eyes, delicate smile, wrapped in glowing yellow silk)] looking outwards with calm wisdom, shrouded in dramatic shadows with empty dark space at lower left.",
+   "chapter": "The Prophecy in the Sky"
+  },
+  {
+   "text": "By the end of this story, you will discover the supernatural miracle that defied an evil king.",
+   "mood": "reveal",
+   "screen": "Low-angle shot of [Kamsa (tyrannical king with muscular build, fierce scowl, sharp black mustache, heavy gold armor, jeweled crown)] gripping a gleaming sword, lightning flashing behind his towering stone fortress.",
+   "chapter": null
+  },
+  {
+   "text": "Our tale begins in Mathura, an ancient kingdom on the banks of the sacred Yamuna River.",
+   "mood": "calm",
+   "screen": "Wide scenic vista of ancient Mathura city at sunset, grand golden palace spires reflecting in the sparkling river waters under a serene orange sky.",
+   "chapter": null
+  },
+  {
+   "text": "Mathura is celebrating the grand wedding of Princess Devaki and the noble warrior Prince Vasudeva.",
+   "mood": "calm",
+   "screen": "Joyful city square filled with floating flower petals, where [Devaki (gentle Yadava princess with long black hair, tearful eyes, fading golden ornaments, dressed in red and gold saree)] rides a flower-decked royal chariot.",
+   "chapter": null
+  },
+  {
+   "text": "Devaki's cousin, Prince Kamsa, loves his sister dearly and drives the wedding chariot himself.",
+   "mood": "calm",
+   "screen": "Medium shot of [Kamsa (tyrannical king with muscular build, fierce scowl, sharp black mustache, heavy gold armor, jeweled crown)] holding golden chariot reins with a proud smile, guiding white horses through cheering crowds.",
+   "chapter": null
+  },
+  {
+   "text": "Musicians play flutes and beating drums as flowers shower down upon the happy royal couple.",
+   "mood": "calm",
+   "screen": "Streets lined with cheering citizens throwing jasmine garlands, musicians blowing silver conches, colorful silk banners fluttering between marble city pillars.",
+   "chapter": null
+  },
+  {
+   "text": "Suddenly, thick dark clouds roll across the sunny sky, turning daytime into eerie black twilight.",
+   "mood": "suspense",
+   "screen": "Ominous black storm clouds swirling suddenly over the royal chariot, casting deep shadows across the panicked faces of citizens in the city square.",
+   "chapter": null
+  },
+  {
+   "text": "A booming voice echoes from the heavens, shaking the ground beneath the royal chariot.",
+   "mood": "suspense",
+   "screen": "Fierce lightning bolt splitting the dark sky directly above the chariot, illuminating frightened horses rearing up in sheer panic.",
+   "chapter": null
+  },
+  {
+   "text": "\"Foolish Kamsa!\" the heavenly voice thunders. \"The eighth son born to Devaki will be your death!\"",
+   "mood": "reveal",
+   "screen": "Dramatic upward angle of lightning clouds forming a glowing, celestial wheel of light while the crowds cover their ears in terror.",
+   "chapter": null
+  },
+  {
+   "text": "Terror and rage twist Kamsa's face into the sneer of a bloodthirsty demon.",
+   "mood": "action",
+   "screen": "Close-up of [Kamsa (tyrannical king with muscular build, fierce scowl, sharp black mustache, heavy gold armor, jeweled crown)] grinding his teeth, veins bulging on his forehead as his eyes burn with murderous hatred.",
+   "chapter": null
+  },
+  {
+   "text": "He draws his curved sword and grabs Devaki by her hair, determined to kill her instantly.",
+   "mood": "action",
+   "screen": "Tense eye-level shot of [Kamsa (tyrannical king with muscular build, fierce scowl, sharp black mustache, heavy gold armor, jeweled crown)] raising his iron blade over [Devaki (gentle Yadava princess with long black hair, tearful eyes, fading golden ornaments, dressed in red and gold saree)] cowering in absolute terror.",
+   "chapter": null
+  },
+  {
+   "text": "Can a desperate husband save his bride before Kamsa's blade falls?",
+   "mood": "suspense",
+   "screen": "[Vasudeva (noble Yadava prince with dark curly hair, golden crown, solemn brown eyes, dressed in torn silk dhoti)] stepping bravely between the sword and his bride, hands raised in urgent plea.",
+   "chapter": null
+  },
+  {
+   "text": "Vasudeva begs for Devaki's life, promising to hand over every baby born to them.",
+   "mood": "sad",
+   "screen": "Kneeling in dust, [Vasudeva (noble Yadava prince with dark curly hair, golden crown, solemn brown eyes, dressed in torn silk dhoti)] clasps the armored feet of the furious tyrant, tears in his eyes.",
+   "chapter": "The Dungeon of Sorrow"
+  },
+  {
+   "text": "Kamsa hesitates, knowing Vasudeva is a prince of unquestioned honor who never breaks his word.",
+   "mood": "suspense",
+   "screen": "[Kamsa (tyrannical king with muscular build, fierce scowl, sharp black mustache, heavy gold armor, jeweled crown)] lowering his sharp steel sword slightly, staring down with cold, calculating eyes.",
+   "chapter": null
+  },
+  {
+   "text": "Instead of executing them, Kamsa overthrows his own father, King Ugrasena, and seizes the throne.",
+   "mood": "action",
+   "screen": "Grand palace throne room where armored soldiers drag the elderly king away while [Kamsa (tyrannical king with muscular build, fierce scowl, sharp black mustache, heavy gold armor, jeweled crown)] sits upon the golden lion throne.",
+   "chapter": null
+  },
+  {
+   "text": "He casts Devaki and Vasudeva into the deepest, darkest stone dungeon beneath the fortress.",
+   "mood": "sad",
+   "screen": "Dark stone subterranean prison corridor illuminated only by flickering torchlight, as heavy iron bars slam shut behind the weeping couple.",
+   "chapter": null
+  },
+  {
+   "text": "Heavy iron chains bind Vasudeva's wrists and ankles, locking him to the damp stone wall.",
+   "mood": "sad",
+   "screen": "Close-up of thick rusty iron shackles cutting into the bruised wrists of [Vasudeva (noble Yadava prince with dark curly hair, golden crown, solemn brown eyes, dressed in torn silk dhoti)] against cold granite blocks.",
+   "chapter": null
+  },
+  {
+   "text": "Fierce demon guards stand vigil outside their cell day and night, weapons drawn.",
+   "mood": "suspense",
+   "screen": "Row of intimidating, armored guards with spiked maces and torches standing rigid before massive iron gates covered in multiple heavy locks.",
+   "chapter": null
+  },
+  {
+   "text": "In that dark prison, Devaki gives birth to their first handsome baby boy.",
+   "mood": "sad",
+   "screen": "Dim corner of the cell where [Devaki (gentle Yadava princess with long black hair, tearful eyes, fading golden ornaments, dressed in red and gold saree)] cradles a tiny newborn wrapped in cloth, weeping softly.",
+   "chapter": null
+  },
+  {
+   "text": "True to his promise, a broken-hearted Vasudeva carries the infant to King Kamsa.",
+   "mood": "sad",
+   "screen": "[Vasudeva (noble Yadava prince with dark curly hair, golden crown, solemn brown eyes, dressed in torn silk dhoti)] walking through stone corridors escorted by guards, holding a small wrapped bundle with trembling hands.",
+   "chapter": null
+  },
+  {
+   "text": "Kamsa laughs cruelly and shows no mercy, ending the innocent child's life on stone.",
+   "mood": "sad",
+   "screen": "Shadowy palace chamber showing only Kamsa's towering silhouette striking downwards, casting a grim shadow across bloodless stone floors.",
+   "chapter": null
+  },
+  {
+   "text": "According to the Bhagavata Purana, this heartbreaking horror repeats five more times.",
+   "mood": "sad",
+   "screen": "Six empty woven wicker cribs resting in dark shadows inside the prison, dimly lit by a dying wall torch.",
+   "chapter": null
+  },
+  {
+   "text": "Six precious sons are gone, and Devaki's heart is shattered into a million pieces.",
+   "mood": "sad",
+   "screen": "Heartbroken [Devaki (gentle Yadava princess with long black hair, tearful eyes, fading golden ornaments, dressed in red and gold saree)] curled upon the cold dirt floor, weeping in the arms of her sorrowful husband.",
+   "chapter": null
+  },
+  {
+   "text": "How much more suffering can two loving parents bear before the gods intervene?",
+   "mood": "suspense",
+   "screen": "Dungeon window showing distant stars through thick crossbars, cold blue moonlight illuminating tears on the cheeks of the imprisoned couple.",
+   "chapter": null
+  },
+  {
+   "text": "Soon, Devaki conceives her seventh child, but this baby feels different from the rest.",
+   "mood": "divine",
+   "screen": "[Devaki (gentle Yadava princess with long black hair, tearful eyes, fading golden ornaments, dressed in red and gold saree)] placing her hands gently on her stomach, bathed in a soft heavenly white luminescence.",
+   "chapter": "The Seventh Child Mystery"
+  },
+  {
+   "text": "A divine power known as Yogamaya descends into the dungeon under Lord Vishnu's command.",
+   "mood": "divine",
+   "screen": "A celestial stream of sparkling golden starlight silently filtering through the stone ceiling into the shadowy cell.",
+   "chapter": null
+  },
+  {
+   "text": "Yogamaya is the goddess of cosmic illusion who bends reality to fulfill the divine plan.",
+   "mood": "divine",
+   "screen": "Ghostly radiant silhouette of [Goddess Yogamaya (radiant eight-armed goddess shining like lightning, holding bow and disc, wearing crown of stars)] floating gracefully above the sleeping prisoners.",
+   "chapter": null
+  },
+  {
+   "text": "With sacred magic, she transfers the unborn baby from Devaki's womb to another mother.",
+   "mood": "divine",
+   "screen": "Ethereal ribbons of blue and golden light softly moving away from Devaki's resting body, glowing like morning dew.",
+   "chapter": null
+  },
+  {
+   "text": "The baby is placed into Queen Rohini, Vasudeva's other virtuous wife living across the river.",
+   "mood": "calm",
+   "screen": "Peaceful village home in Gokul surrounded by green trees, where a gentle woman sleeps under moonlit cotton blankets.",
+   "chapter": null
+  },
+  {
+   "text": "This child will grow to become Balarama, the mighty warrior carrying a divine plow.",
+   "mood": "reveal",
+   "screen": "Visionary glow showing a strong fair-skinned boy wielding a golden plow, surrounded by divine aura and blooming lotus flowers.",
+   "chapter": null
+  },
+  {
+   "text": "The guards report that Devaki had a tragic miscarriage, delighting the paranoid Kamsa.",
+   "mood": "suspense",
+   "screen": "Guards bowing before [Kamsa (tyrannical king with muscular build, fierce scowl, sharp black mustache, heavy gold armor, jeweled crown)] who laughs triumphantly while raising a goblet of wine in his palace hall.",
+   "chapter": null
+  },
+  {
+   "text": "Kamsa believes his greatest threat has vanished, but his fatal hour is drawing near.",
+   "mood": "suspense",
+   "screen": "Kamsa staring into a polished bronze mirror, but his reflection ripples unnaturally, showing storm clouds gathering overhead.",
+   "chapter": null
+  },
+  {
+   "text": "For Devaki soon becomes pregnant for the eighth time, exactly as the prophecy foretold.",
+   "mood": "reveal",
+   "screen": "[Devaki (gentle Yadava princess with long black hair, tearful eyes, fading golden ornaments, dressed in red and gold saree)] sitting proudly against the dungeon pillar, glowing with an unearthly, radiant golden halo.",
+   "chapter": null
+  },
+  {
+   "text": "Her face shines with such blinding beauty that the guards cannot bear to look at her.",
+   "mood": "divine",
+   "screen": "Armored guards squinting and shielding their eyes with raised leather shields as golden light pours out from between the iron cell bars.",
+   "chapter": null
+  },
+  {
+   "text": "Will Kamsa discover the truth before the prophecy takes its final breath?",
+   "mood": "suspense",
+   "screen": "Shadow of Kamsa pacing outside the heavy cell door, sword gripped tightly, while golden light leaks through the door keyhole.",
+   "chapter": null
+  },
+  {
+   "text": "It is the eighth night of the fading moon in the rainy month of Shravana.",
+   "mood": "suspense",
+   "screen": "Wide shot of Mathura swallowed by a ferocious monsoon tempest, raging black clouds pouring torrential rain over the city.",
+   "chapter": "Midnight in the Dungeon"
+  },
+  {
+   "text": "Fierce winds howl through Mathura, tearing roofs and bending giant trees like grass.",
+   "mood": "suspense",
+   "screen": "Palace battlements whipped by fierce gale winds, tearing silk royal flags to shreds as lightning strikes the stone towers.",
+   "chapter": null
+  },
+  {
+   "text": "Deep in the dungeon, at the stroke of midnight, all suffering suddenly ceases.",
+   "mood": "calm",
+   "screen": "Quiet stone dungeon cell completely untouched by the rain, bathed in a tranquil, warm amber glow that softens the damp stones.",
+   "chapter": null
+  },
+  {
+   "text": "A sweet fragrance of wild lotus blossoms fills the foul air of the prison.",
+   "mood": "calm",
+   "screen": "Magical pink lotus petals materializing from thin air, drifting softly down onto the cold stone floor of the prison cell.",
+   "chapter": null
+  },
+  {
+   "text": "Before the astonished parents stands Lord Vishnu Himself, shining like a million suns.",
+   "mood": "divine",
+   "screen": "Full shot of Lord Vishnu standing tall with four arms, holding a golden conch, spinning disc, heavy mace, and beautiful lotus.",
+   "chapter": null
+  },
+  {
+   "text": "He wears dazzling yellow silk garments, a jeweled crown, and the glowing Kaustubha gem.",
+   "mood": "divine",
+   "screen": "Close-up of Vishnu's divine chest adorned with the brilliant Kaustubha gem casting rainbow light across the dungeon walls.",
+   "chapter": null
+  },
+  {
+   "text": "Vasudeva and Devaki fall to their knees in awe, singing praises to the Supreme Lord.",
+   "mood": "divine",
+   "screen": "Low-angle shot of [Vasudeva (noble Yadava prince with dark curly hair, golden crown, solemn brown eyes, dressed in torn silk dhoti)] and [Devaki (gentle Yadava princess with long black hair, tearful eyes, fading golden ornaments, dressed in red and gold saree)] bowing with folded palms in reverence.",
+   "chapter": null
+  },
+  {
+   "text": "Devaki whispers, \"O Lord of the Universe, please hide your four-armed cosmic form!\"",
+   "mood": "suspense",
+   "screen": "Tearful Devaki pointing trembling hands toward the iron door, fearful that Kamsa will rush in and see the divine presence.",
+   "chapter": null
+  },
+  {
+   "text": "\"If Kamsa sees You like this, he will know you are the prophesied slayer!\"",
+   "mood": "suspense",
+   "screen": "Close-up of Devaki's pleading eyes filled with motherly devotion and fear, reflected in the soft light of the deity.",
+   "chapter": null
+  },
+  {
+   "text": "Lord Vishnu smiles gently and gives Vasudeva a shocking divine command.",
+   "mood": "divine",
+   "screen": "Gentle compassionate smile on the blue face of Vishnu, eyes shining with timeless love as his golden crown shimmers.",
+   "chapter": null
+  },
+  {
+   "text": "\"Carry Me to the village of Gokul across the Yamuna River,\" the Lord commands.",
+   "mood": "reveal",
+   "screen": "Vishnu gesturing gracefully toward the barred door, as mystical visions of a tranquil green village appear in glowing mist.",
+   "chapter": null
+  },
+  {
+   "text": "\"Exchange Me with the newborn girl born to Yashoda, and bring her back here.\"",
+   "mood": "suspense",
+   "screen": "Glowing vision fading to show [Baby Krishna (divine infant with dark cloud-blue skin, lotus-shaped eyes, delicate smile, wrapped in glowing yellow silk)] lying upon a bed of soft yellow silk.",
+   "chapter": null
+  },
+  {
+   "text": "How can a chained prisoner walk out of a sealed fortress surrounded by guards?",
+   "mood": "suspense",
+   "screen": "Vasudeva looking down at his thick rusted chains, bewildered and desperate, wondering how this impossible journey could begin.",
+   "chapter": null
+  },
+  {
+   "text": "In an instant, the four-armed deity turns into a tiny, beautiful baby boy.",
+   "mood": "divine",
+   "screen": "Soft flash of light revealing [Baby Krishna (divine infant with dark cloud-blue skin, lotus-shaped eyes, delicate smile, wrapped in glowing yellow silk)] kicking his tiny legs happily on the stone floor.",
+   "chapter": "The Chains Shatter"
+  },
+  {
+   "text": "Krishna has skin like a dark rain cloud, curly black hair, and eyes like lotuses.",
+   "mood": "divine",
+   "screen": "Warm close-up of Baby Krishna sucking his tiny thumb, his dark blue skin radiant, smiling innocently into his mother's eyes.",
+   "chapter": null
+  },
+  {
+   "text": "Devaki kisses her eighth child with boundless love, knowing she must let him go.",
+   "mood": "sad",
+   "screen": "[Devaki (gentle Yadava princess with long black hair, tearful eyes, fading golden ornaments, dressed in red and gold saree)] pressing her lips to the baby's forehead, silent tears running down her cheeks.",
+   "chapter": null
+  },
+  {
+   "text": "Suddenly, a sharp metallic click echoes through the subterranean cell.",
+   "mood": "reveal",
+   "screen": "Extreme close-up of iron rivets snapping and iron links cracking cleanly in half on Vasudeva's wrists.",
+   "chapter": null
+  },
+  {
+   "text": "The heavy iron shackles drop from Vasudeva's arms and legs, clattering harmlessly to the ground.",
+   "mood": "reveal",
+   "screen": "[Vasudeva (noble Yadava prince with dark curly hair, golden crown, solemn brown eyes, dressed in torn silk dhoti)] staring in disbelief at his free, unchained hands as the iron bands lie broken on the floor.",
+   "chapter": null
+  },
+  {
+   "text": "Vasudeva gently lifts the baby and places Him into a broad wicker basket.",
+   "mood": "calm",
+   "screen": "Vasudeva carefully laying [Baby Krishna (divine infant with dark cloud-blue skin, lotus-shaped eyes, delicate smile, wrapped in glowing yellow silk)] inside a woven reed basket cushioned with clean cotton cloth.",
+   "chapter": null
+  },
+  {
+   "text": "He hoists the heavy wicker basket onto his head and approaches the iron door.",
+   "mood": "suspense",
+   "screen": "Eye-level shot of Vasudeva carrying the basket balanced on his head, walking cautiously toward the massive barred cell door.",
+   "chapter": null
+  },
+  {
+   "text": "Outside, every single armed guard has fallen into a deep, magical slumber.",
+   "mood": "calm",
+   "screen": "Demonic prison guards slumped against the stone corridor walls, heavy spears fallen from their hands, snoring deeply under a spell.",
+   "chapter": null
+  },
+  {
+   "text": "Huge iron bolts slide back silently, and the gigantic locked gates swing slowly open.",
+   "mood": "reveal",
+   "screen": "Three massive iron prison doors opening wide on their own without making a single sound, revealing the stormy courtyard outside.",
+   "chapter": null
+  },
+  {
+   "text": "The entire palace of King Kamsa is frozen in an unnatural, dreamlike sleep.",
+   "mood": "suspense",
+   "screen": "Wide courtyard shot of watchdogs sleeping near stone steps and sentries slumped over palace walls under pouring rain.",
+   "chapter": null
+  },
+  {
+   "text": "Vasudeva slips into the raging storm, but will the swollen river swallow them alive?",
+   "mood": "suspense",
+   "screen": "Vasudeva stepping outside into the black raging monsoon rain, the dark turbulent waters of the Yamuna River visible in the distance.",
+   "chapter": null
+  },
+  {
+   "text": "Vasudeva reaches the banks of the sacred Yamuna, but finds a nightmare awaiting him.",
+   "mood": "suspense",
+   "screen": "Muddy riverbank where the Yamuna River surges violently with ferocious white foam and roaring whirlpools beneath flashing lightning.",
+   "chapter": "Crossing the Roaring Yamuna"
+  },
+  {
+   "text": "The river is overflowing with deadly currents, uprooted trees, and crashing black waves.",
+   "mood": "suspense",
+   "screen": "Massive waves crashing against jagged rocks, sweeping giant timber trunks downstream in the terrifying monsoon flash flood.",
+   "chapter": null
+  },
+  {
+   "text": "There are no boats, no rafts, and no fishermen in sight on this stormy night.",
+   "mood": "suspense",
+   "screen": "Empty dark river shore whipped by driving wind and torrential downpour, completely desolate and forbidding.",
+   "chapter": null
+  },
+  {
+   "text": "Vasudeva holds the basket tightly against his chest, terrified his baby will drown.",
+   "mood": "sad",
+   "screen": "Close-up of [Vasudeva (noble Yadava prince with dark curly hair, golden crown, solemn brown eyes, dressed in torn silk dhoti)] shielding the wicker basket with his body, water streaming down his face.",
+   "chapter": null
+  },
+  {
+   "text": "Suddenly, a giant shape rises up silently from the black, frothing water.",
+   "mood": "reveal",
+   "screen": "A colossal serpent silhouette emerging majestically from the churning river waves, glowing with a soft, ethereal silvery light.",
+   "chapter": null
+  },
+  {
+   "text": "It is Sheshanaga, the cosmic thousand-headed serpent, descending to protect his Lord.",
+   "mood": "divine",
+   "screen": "Splendid low-angle view of [Sheshanaga (enormous celestial serpent with five shining hoods, glowing eyes, shimmering silver scales)] spreading its massive hoods over the basket like an umbrella.",
+   "chapter": null
+  },
+  {
+   "text": "The snake's broad hoods spread out like a royal canopy, blocking every single drop of rain.",
+   "mood": "divine",
+   "screen": "Raindrops bouncing harmlessly off the glowing scales of Sheshanaga's hoods while [Baby Krishna (divine infant with dark cloud-blue skin, lotus-shaped eyes, delicate smile, wrapped in glowing yellow silk)] stays completely dry inside the basket.",
+   "chapter": null
+  },
+  {
+   "text": "Trusting the divine will, Vasudeva steps courageously into the freezing, deep water.",
+   "mood": "action",
+   "screen": "Vasudeva wading into the surging river, water rising swiftly to his chest, basket held high upon his head.",
+   "chapter": null
+  },
+  {
+   "text": "The water rises higher and higher, reaching up to Vasudeva's very chin.",
+   "mood": "suspense",
+   "screen": "Tense eye-level shot of Vasudeva tilting his head back to breathe as muddy waves lap right against the rim of the wicker basket.",
+   "chapter": null
+  },
+  {
+   "text": "Baby Krishna stretches out one tiny lotus foot and lets His toes touch the water.",
+   "mood": "divine",
+   "screen": "Close-up of a tiny dark-blue baby foot extending over the wicker basket rim, touching the turbulent surface of the raging river.",
+   "chapter": null
+  },
+  {
+   "text": "Instantly, River Yamuna calms, parting her waters to create a safe dry passage.",
+   "mood": "reveal",
+   "screen": "Miraculous wide shot of the river splitting into two massive walls of water, leaving a sandy dry pathway across the riverbed.",
+   "chapter": null
+  },
+  {
+   "text": "Can Vasudeva reach the village of cowherds before the dawn reveals his escape?",
+   "mood": "suspense",
+   "screen": "Vasudeva walking swiftly along the dry riverbed between towering walls of quiet water toward the distant moonlit village of Gokul.",
+   "chapter": null
+  },
+  {
+   "text": "Vasudeva arrives at the peaceful village of Gokul while all its residents sleep soundly.",
+   "mood": "calm",
+   "screen": "Cozy thatch-roofed cottages and wooden fences in Gokul under a calming blue moonlight, cows resting peacefully in open pens.",
+   "chapter": "The Silent Exchange"
+  },
+  {
+   "text": "He quietly enters the home of his dear friend Nanda, the noble chief of cowherds.",
+   "mood": "calm",
+   "screen": "Vasudeva stepping barefoot through an unlocked wooden doorway into a warm, clay-floored home softly lit by an oil lamp.",
+   "chapter": null
+  },
+  {
+   "text": "Nanda's wife, Queen Yashoda, is sleeping deeply, exhausted from giving birth to a daughter.",
+   "mood": "calm",
+   "screen": "Gentle Indian mother resting on a comfortable cot, fast asleep under soft blankets with a tiny newborn beside her.",
+   "chapter": null
+  },
+  {
+   "text": "Because of Yogamaya's spell, Yashoda does not even know if she birthed a boy or a girl.",
+   "mood": "calm",
+   "screen": "Close-up of the sleeping mother's serene face, unaware of the cosmic drama unfolding right beside her bed.",
+   "chapter": null
+  },
+  {
+   "text": "With tears in his eyes, Vasudeva places Baby Krishna gently beside the sleeping mother.",
+   "mood": "sad",
+   "screen": "Vasudeva carefully laying [Baby Krishna (divine infant with dark cloud-blue skin, lotus-shaped eyes, delicate smile, wrapped in glowing yellow silk)] beside the sleeping woman, whispering a final silent blessing.",
+   "chapter": null
+  },
+  {
+   "text": "He then picks up Yashoda's newborn baby girl and places her into his empty basket.",
+   "mood": "suspense",
+   "screen": "Vasudeva lifting a sleeping baby girl wrapped in soft pink cloth, placing her into the wicker basket with utmost gentleness.",
+   "chapter": null
+  },
+  {
+   "text": "Krishna opens His eyes and smiles at His father, offering silent courage for the journey.",
+   "mood": "divine",
+   "screen": "Baby Krishna glancing up from the bed, his dark eyes sparkling like constellations, bringing an instant wave of peace.",
+   "chapter": null
+  },
+  {
+   "text": "Vasudeva hurries back across the parted Yamuna and returns to the prison fortress of Mathura.",
+   "mood": "action",
+   "screen": "Vasudeva crossing the riverbed in haste as the first faint hints of dawn appear in the distant eastern sky.",
+   "chapter": null
+  },
+  {
+   "text": "The moment he re-enters his dungeon cell, the iron doors slam shut and chains lock into place.",
+   "mood": "suspense",
+   "screen": "Heavy iron doors slamming shut with a loud clang, and rusty chains automatically wrapping around Vasudeva's wrists and ankles.",
+   "chapter": null
+  },
+  {
+   "text": "Suddenly, the newborn baby girl in the basket lets out a loud, piercing cry.",
+   "mood": "suspense",
+   "screen": "The baby girl crying in the wicker basket on the dungeon floor, her shrill cry echoing through the silent corridors.",
+   "chapter": null
+  },
+  {
+   "text": "The guards snap awake, jump to their feet, and rush straight to King Kamsa's bedroom.",
+   "mood": "action",
+   "screen": "Guards shaking their heads in confusion, grasping their spears, and sprinting frantically up the spiral stone stairs of the palace.",
+   "chapter": "The Goddess Reveals the Truth"
+  },
+  {
+   "text": "\"The eighth child is born!\" they shout, sending panic through the tyrannical king's heart.",
+   "mood": "action",
+   "screen": "[Kamsa (tyrannical king with muscular build, fierce scowl, sharp black mustache, heavy gold armor, jeweled crown)] bolting awake in his luxurious royal bed, his face pale with sudden horror.",
+   "chapter": null
+  },
+  {
+   "text": "Kamsa bursts into the dungeon, eyes wild with fury, his sword unsheathed and glinting cold.",
+   "mood": "action",
+   "screen": "Kamsa kicking open the iron prison gate, hair wild and sword drawn, marching toward the trembling prisoners like an enraged demon.",
+   "chapter": null
+  },
+  {
+   "text": "Devaki throws herself at his feet, pleading desperately for the innocent little girl's life.",
+   "mood": "sad",
+   "screen": "[Devaki (gentle Yadava princess with long black hair, tearful eyes, fading golden ornaments, dressed in red and gold saree)] clutching Kamsa's boots, begging with folded hands: \"It is only a girl, brother! She cannot harm you!\"",
+   "chapter": null
+  },
+  {
+   "text": "Cruel Kamsa shows no pity, snatching the newborn baby girl ruthlessly by her tiny feet.",
+   "mood": "action",
+   "screen": "Kamsa raising the helpless baby high into the air above a jagged stone slab, sneering with heartless arrogance.",
+   "chapter": null
+  },
+  {
+   "text": "He swings the baby downward against the stone, but a blinding flash of lightning erupts!",
+   "mood": "reveal",
+   "screen": "Blinding burst of radiant rainbow light exploding from the infant, knocking Kamsa backward onto the damp stone floor.",
+   "chapter": null
+  },
+  {
+   "text": "The child slips freely from his grip, flying straight up into the open night sky.",
+   "mood": "divine",
+   "screen": "The baby transforming into golden light, soaring majestically through the stone ceiling into the swirling storm clouds above.",
+   "chapter": null
+  },
+  {
+   "text": "She transforms into the magnificent eight-armed Goddess Yogamaya, glowing with celestial fire.",
+   "mood": "divine",
+   "screen": "Towering image of [Goddess Yogamaya (radiant eight-armed goddess shining like lightning, holding bow and disc, wearing crown of stars)] holding divine weapons, standing proudly upon a golden lion.",
+   "chapter": null
+  },
+  {
+   "text": "\"Foolish Kamsa!\" she laughs, her thunderous voice echoing across all the three worlds.",
+   "mood": "divine",
+   "screen": "The Goddess looking down at the palace with majestic scorn, lightning crackling around her starry jeweled crown.",
+   "chapter": null
+  },
+  {
+   "text": "\"The One who will destroy you has already been born in safety far beyond your reach!\"",
+   "mood": "reveal",
+   "screen": "Close-up of [Kamsa (tyrannical king with muscular build, fierce scowl, sharp black mustache, heavy gold armor, jeweled crown)] falling to his knees on the palace balcony, his sword slipping from his trembling hand in absolute defeat.",
+   "chapter": null
+  },
+  {
+   "text": "The goddess vanishes into the heavens, leaving the wicked tyrant trembling with cold, helpless dread.",
+   "mood": "suspense",
+   "screen": "Golden light fading into the starry night sky as morning sun rays gently break over the horizon of Mathura.",
+   "chapter": null
+  },
+  {
+   "text": "Meanwhile in Gokul, Baby Krishna rests happily in Yashoda's arms, bringing hope to the universe.",
+   "mood": "calm",
+   "screen": "Peaceful morning light filling Yashoda's home as villagers gather with smiles to gaze upon [Baby Krishna (divine infant with dark cloud-blue skin, lotus-shaped eyes, delicate smile, wrapped in glowing yellow silk)].",
+   "chapter": null
+  },
+  {
+   "text": "No fortress on Earth can stop divine destiny when righteousness rises to defeat evil.",
+   "mood": "calm",
+   "screen": "Glorious sunrise over the Yamuna River, golden light reflecting on calm waters as white lotuses bloom in celebration.",
+   "chapter": null
+  },
+  {
+   "text": "Which moment of this miracle moved you most: the chains breaking or the river parting?",
+   "mood": "calm",
+   "screen": "Split composition showing the broken iron chains on the left and the parted waters of Yamuna on the right, glowing warmly under morning light.",
+   "chapter": null
+  }
+ ]
+}

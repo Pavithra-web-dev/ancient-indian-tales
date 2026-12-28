@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why did Lord Murugan, commander of the gods, abandon heaven to live barefoot on a lonely hill?",
+   "mood": "suspense",
+   "screen": "Extreme close-up of Lord Murugan [radiant youthful prince with determined eyes, wearing a simple ascetic cloth], standing alone against a dramatic stormy sunset sky, looking into the distance with poignant resolve, cinematic side lighting."
+  },
+  {
+   "text": "According to Tamil legends, sage Narada brings a magical fruit of supreme wisdom to Mount Kailash.",
+   "mood": "divine",
+   "screen": "Sage Narada, carrying an antique tanpura, respectfully offers a glowing, radiant golden mango to Lord Shiva [ascetic god with matted locks, crescent moon in hair] on snow-capped Mount Kailash under luminous blue twilight."
+  },
+  {
+   "text": "Lord Shiva sets a challenge: whoever circles the entire universe first wins the fruit.",
+   "mood": "reveal",
+   "screen": "Lord Shiva holding the glowing fruit between his two young sons, pointing toward the vast starry cosmos, eye-level wide shot, sacred mountain peaks glowing under starlight."
+  },
+  {
+   "text": "Lord Murugan [radiant youthful prince holding a golden spear Vel] speeds into the cosmos on his peacock.",
+   "mood": "action",
+   "screen": "Lord Murugan [radiant youthful prince holding a golden spear Vel] soaring through swirling galactic nebulae on a magnificent emerald peacock, trailing brilliant ribbons of starlight, low angle dynamic action shot."
+  },
+  {
+   "text": "But Lord Ganesha [elephant-headed god with gentle eyes] calmly circles his parents, Shiva and Parvati.",
+   "mood": "calm",
+   "screen": "Lord Ganesha [elephant-headed god with gentle eyes, draped in yellow silk] folding his hands in reverence as he walks peacefully around Lord Shiva and smiling Goddess Parvati on their icy throne."
+  },
+  {
+   "text": "Ganesha says, \"My parents are my entire universe,\" and wins the prize.",
+   "mood": "reveal",
+   "screen": "Medium shot of Lord Shiva placing the radiant golden fruit into the trunk of a beaming Lord Ganesha [elephant-headed god with gentle eyes], warm golden rays washing over the snowy sanctuary."
+  },
+  {
+   "text": "When Murugan returns from deep space, he finds the contest already decided.",
+   "mood": "suspense",
+   "screen": "Lord Murugan [radiant youthful prince holding a golden spear Vel] landing on Kailash atop his peacock, eyes wide in disbelief as he sees his brother holding the prize, high-contrast cool lighting."
+  },
+  {
+   "text": "Hurt and angry, Murugan sheds his royal jewelry and abandons his heavenly home.",
+   "mood": "sad",
+   "screen": "Lord Murugan casting his jeweled crown, royal necklaces, and silk armor onto the snowy ground, turning his back on his family, dramatic wide shot filled with sorrowful shadows."
+  },
+  {
+   "text": "He travels south to the hill of Palani, choosing to live as a humble ascetic.",
+   "mood": "calm",
+   "screen": "Lord Murugan [radiant youthful prince with flowing dark hair, wearing only a simple loincloth] walking barefoot up the rugged stone steps of Palani hill, carrying his Vel spear at sunrise."
+  },
+  {
+   "text": "Shiva follows him, consoling, \"You are the fruit of wisdom yourself!\"",
+   "mood": "divine",
+   "screen": "Lord Shiva appearing in a beam of heavenly sunlight atop the green rocky hill, placing a hand on Murugan's shoulder, divine golden aura illuminating the ancient landscape."
+  },
+  {
+   "text": "Would you have chosen Murugan's hard work, or Ganesha's clever insight?",
+   "mood": "reveal",
+   "screen": "Split screen composition showing Lord Murugan standing majestic with his spear on Palani Hill on the left, and Lord Ganesha smiling serenely with the golden fruit on the right."
+  }
+ ]
+}
