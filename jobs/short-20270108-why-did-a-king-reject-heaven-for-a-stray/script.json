@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why did an Indian king reject heaven itself for a homeless stray dog?",
+   "mood": "suspense",
+   "screen": "[Yudhishthira (noble king with silver hair, weathered face, ragged white traveler robes, carrying a simple wooden staff)] turns away from a blinding golden portal, looking down at [The dog (slender stray dog with scruffy brown fur, dusty paws, and warm loyal brown eyes)], frozen mountain peak, wide low-angle shot."
+  },
+  {
+   "text": "According to the Mahabharata, this incredible choice revealed the truest meaning of goodness.",
+   "mood": "calm",
+   "screen": "[Yudhishthira (noble king with silver hair, weathered face, ragged white traveler robes, carrying a simple wooden staff)] gently kneels on icy snow, tenderly stroking the head of [The dog (slender stray dog with scruffy brown fur, dusty paws, and warm loyal brown eyes)], snowy mist, medium shot."
+  },
+  {
+   "text": "Old King Yudhishthira climbs the frozen Himalayas toward the gates of paradise.",
+   "mood": "action",
+   "screen": "[Yudhishthira (noble king with silver hair, weathered face, ragged white traveler robes, carrying a simple wooden staff)] walks uphill through a fierce snowstorm along a narrow rocky ledge, determined expression, towering icy Himalayan peaks in background, dramatic wide shot."
+  },
+  {
+   "text": "One by one, his beloved family falls and perishes in the snow.",
+   "mood": "sad",
+   "screen": "[Yudhishthira (noble king with silver hair, weathered face, ragged white traveler robes, carrying a simple wooden staff)] pauses in grief, looking back at distant footprints vanishing beneath blowing snow on an empty frozen ridge, somber cold blue lighting, cinematic shot."
+  },
+  {
+   "text": "Only one silent companion remains: a scruffy, faithful brown dog.",
+   "mood": "calm",
+   "screen": "[The dog (slender stray dog with scruffy brown fur, dusty paws, and warm loyal brown eyes)] walks closely beside the footsteps of [Yudhishthira (noble king with silver hair, weathered face, ragged white traveler robes, carrying a simple wooden staff)], snowy mountain trail, close-up tracking shot."
+  },
+  {
+   "text": "Suddenly, Indra, king of the gods, descends in a dazzling golden chariot.",
+   "mood": "divine",
+   "screen": "[Lord Indra (resplendent king of gods, golden armor, jeweled crown, shining celestial aura)] hovers in the stormy sky atop a radiant flying golden chariot surrounded by bright lightning and swirling clouds, looking down, epic wide shot."
+  },
+  {
+   "text": "Indra invites the king inside, but orders him to leave the dog behind.",
+   "mood": "suspense",
+   "screen": "[Lord Indra (resplendent king of gods, golden armor, jeweled crown, shining celestial aura)] extends his hand from the glowing chariot while pointing sternly at [The dog (slender stray dog with scruffy brown fur, dusty paws, and warm loyal brown eyes)], dramatic contrasting light, medium shot."
+  },
+  {
+   "text": "Yudhishthira firmly refuses to enter heaven without his loyal friend.",
+   "mood": "suspense",
+   "screen": "[Yudhishthira (noble king with silver hair, weathered face, ragged white traveler robes, carrying a simple wooden staff)] stands resolutely in front of [The dog (slender stray dog with scruffy brown fur, dusty paws, and warm loyal brown eyes)], hands clasped in respectful refusal, eye-level shot."
+  },
+  {
+   "text": "He declares that abandoning anyone who trusts you is an unforgivable sin.",
+   "mood": "calm",
+   "screen": "[Yudhishthira (noble king with silver hair, weathered face, ragged white traveler robes, carrying a simple wooden staff)] speaks with solemn dignity against the howling wind, righteous gaze, soft celestial illumination reflecting in his eyes, powerful close-up shot."
+  },
+  {
+   "text": "Instantly, the humble dog begins to glow with blinding celestial light!",
+   "mood": "reveal",
+   "screen": "[The dog (slender stray dog with scruffy brown fur, dusty paws, and warm loyal brown eyes)] is engulfed in radiant beams of divine white and gold light, melting the surrounding snow, dynamic low-angle shot, awe-inspiring lighting."
+  },
+  {
+   "text": "The animal reveals himself as Dharma, the god of justice, testing the king's heart.",
+   "mood": "divine",
+   "screen": "[Lord Dharma (majestic radiant deity in white silk robes, emanating divine golden light and serene wisdom)] stands tall where the animal sat, smiling warmly down at a stunned [Yudhishthira (noble king with silver hair, weathered face, ragged white traveler robes, carrying a simple wooden staff)], medium shot."
+  },
+  {
+   "text": "Would you choose paradise, or would you stand by your loyal companion?",
+   "mood": "calm",
+   "screen": "[Lord Dharma (majestic radiant deity in white silk robes, emanating divine golden light and serene wisdom)] and [Lord Indra (resplendent king of gods, golden armor, jeweled crown, shining celestial aura)] welcome [Yudhishthira (noble king with silver hair, weathered face, ragged white traveler robes, carrying a simple wooden staff)] into golden celestial gates, peaceful glow."
+  }
+ ]
+}
