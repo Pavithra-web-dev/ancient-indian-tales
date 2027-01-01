@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "series": "Ancient Indian Tales",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "captions": "words",
+ "beats": [
+  {
+   "text": "Why did thousands of warriors fail to budge a bow that one young prince broke like a twig?",
+   "mood": "suspense",
+   "screen": "Pinaka glowing with divine energy inside an eight-wheeled iron cart, dozens of muscular guards straining to push it across a royal marble hall, cinematic low angle, dramatic golden sunbeams illuminating the colossal divine bow."
+  },
+  {
+   "text": "According to the Ramayana, this is Pinaka, the colossal bow of Lord Shiva, god of destruction.",
+   "mood": "divine",
+   "screen": "Lord Shiva standing atop Mount Kailash holding his massive glowing bow Pinaka, blue skin, crescent moon in matted hair, trident nearby, stormy cosmic skies, wide angle, ethereal mystical glow."
+  },
+  {
+   "text": "King Janaka decrees that only the hero who strings this divine weapon will marry Princess Sita.",
+   "mood": "calm",
+   "screen": "King Janaka standing on an ornate palace balcony pointing toward Pinaka resting in a grand courtyard, Princess Sita [beautiful young princess in red bridal silk, gold crown] watching anxiously, warm royal sunset lighting, medium shot."
+  },
+  {
+   "text": "Powerful rulers strain and sweat, yet the sacred bow does not move a single millimeter.",
+   "mood": "battle",
+   "screen": "A row of heavily armored muscular kings straining red-faced and sweating, desperately trying to lift Pinaka from its iron stand, failing completely, dust rising, dramatic side angle, intense arena lighting."
+  },
+  {
+   "text": "Then, serene Prince Rama steps forward without a trace of pride.",
+   "mood": "calm",
+   "screen": "Prince Rama [young handsome prince with blue skin, radiant face, simple yellow silk dhoti, golden earrings] walking calmly past bowed spectators toward the giant bow, serene expression, soft morning light, centered medium shot."
+  },
+  {
+   "text": "Effortlessly, Rama lifts the mountain-heavy bow using only his left hand.",
+   "mood": "reveal",
+   "screen": "Prince Rama [young handsome prince with blue skin, radiant face, simple yellow silk dhoti, golden earrings] lifting the massive Pinaka bow effortlessly with his left hand, astonished onlookers gaping in background, dynamic low angle."
+  },
+  {
+   "text": "As he bends it to secure the bowstring, a thunderous crack shatters the silence.",
+   "mood": "suspense",
+   "screen": "Close-up of Prince Rama [young handsome prince with blue skin, radiant face, simple yellow silk dhoti, golden earrings] drawing back the thick golden string of Pinaka, golden sparks radiating, intense focused expression, vibrant backlighting."
+  },
+  {
+   "text": "Shiva's invincible bow breaks completely in half, shaking the entire universe!",
+   "mood": "action",
+   "screen": "Pinaka snapping in two with a burst of blinding white celestial light, shockwaves rippling across the royal court, terrified spectators shielding their eyes, high-impact dramatic angle, cosmic particle effects."
+  },
+  {
+   "text": "Rama proves that true divine power belongs to humility, not brute force.",
+   "mood": "divine",
+   "screen": "Princess Sita [beautiful young princess in red bridal silk, gold crown] smiling joyfully as she places a fragrant floral garland around Prince Rama [young handsome prince with blue skin, radiant face], flower petals falling from golden skies."
+  },
+  {
+   "text": "Could anyone else in the cosmos have strung Shiva's sacred bow?",
+   "mood": "reveal",
+   "screen": "Prince Rama [young handsome prince with blue skin, radiant face, simple yellow silk dhoti, golden earrings] bowing respectfully before the broken halves of Pinaka on the marble floor, humble and calm, peaceful divine golden glow."
+  }
+ ]
+}
